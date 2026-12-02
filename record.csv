@@ -367,7 +367,7 @@ Arborophila crudigularis,0,
 Arborophila davidi,0,吉仙国家公园 10%;
 Arborophila gingica,1,2个亚种;----------------------------------------------------;2019-4-27 厦门杉级内(gingica);2019-8-19 新加坡裕廊飞禽公园;
 Arborophila hyperythra,0,Kinabalu Park--HQ area 35%;Kinabalu Park--Power Station Road 24%;Kinabalu Park--Summit trail 9%;Kinabalu Park--Laban Rata 4%;
-Arborophila javanica,0,
+Arborophila javanica,2,
 Arborophila mandellii,0,
 Arborophila orientalis,1,单型种(全);----------------------------------------------------;2026-10-3 印尼伊真火山;
 Arborophila rolli,0,
@@ -560,7 +560,7 @@ Poliocephalus poliocephalus,0,
 Poliocephalus rufopectus,1,单型种(全);----------------------------------------------------;2019-1-15 新西兰北岛霍比屯;
 Podiceps andinus,0,
 Podiceps auritus,3,2个亚种;----------------------------------------------------;2022-7-16 多伦多Rouge beach公园(cornutus);
-Podiceps cristatus,5,3个亚种;----------------------------------------------------;2019-1-28 新西兰南岛Omarama(australis);2020-1-4 厦门翔安东埭桥水库(cristatus);2020-7-28 西藏羊卓雍措湖(cristatus);2020-10-31 陕西西安湖(cristatus);2023-7-6 新疆玛纳斯湿地公园(cristatus);2024-3-1 四川德阳旌河(cristatus);
+Podiceps cristatus,1,3个亚种;----------------------------------------------------;2019-1-28 新西兰南岛Omarama(australis);2020-1-4 厦门翔安东埭桥水库(cristatus);2020-7-28 西藏羊卓雍措湖(cristatus);2020-10-31 陕西西安湖(cristatus);2023-7-6 新疆玛纳斯湿地公园(cristatus);2024-3-1 四川德阳旌河(cristatus);
 Podiceps gallardoi,0,
 Podiceps grisegena,3,2个亚种;----------------------------------------------------;2022-6-18 多伦多Thompson公园(holbollii);
 Podiceps major,0,
@@ -664,7 +664,7 @@ Centropus melanops,0,
 Centropus menbeki,0,Malagufuk village 14%;
 Centropus milo,0,
 Centropus monachus,0,
-Centropus nigrorufus,0,
+Centropus nigrorufus,2,
 Centropus phasianinus,0,
 Centropus rectunguis,0,
 Centropus senegalensis,0,
@@ -680,7 +680,7 @@ Ceuthmochares aereus,0,
 Ceuthmochares australis,0,
 Taccocua leschenaultii,0,
 Zanclostomus javanicus,0,
-Phaenicophaeus curvirostris,2,
+Phaenicophaeus curvirostris,0,
 Phaenicophaeus diardi,0,
 Phaenicophaeus oeneicaudus,0,
 Phaenicophaeus pyrrhocephalus,0,
@@ -692,7 +692,7 @@ Dasylophus cumingi,0,
 Dasylophus superciliosus,0,
 Clamator coromandus,1,单型种(全);----------------------------------------------------;2019-4-27 厦门同安杉际内;
 Clamator glandarius,0,
-Clamator jacobinus,0,
+Clamator jacobinus,4,
 Clamator levaillantii,0,
 Coccycua cinerea,0,
 Coccycua minuta,0,
@@ -725,9 +725,9 @@ Chrysococcyx caprius,0,
 Chrysococcyx cupreus,0,
 Chrysococcyx flavigularis,0,
 Chrysococcyx klaas,0,
-Chrysococcyx maculatus,2,长地方水库 22%;
-Chrysococcyx xanthorhynchus,2,版纳植物园10%;
-Chalcites basalis,2,Muara Angke NR 3%;
+Chrysococcyx maculatus,6,长地方水库 22%;
+Chrysococcyx xanthorhynchus,0,版纳植物园10%;
+Chalcites basalis,4,Muara Angke NR 3%;
 Chalcites crassirostris,0,
 Chalcites lucidus,0,
 Chalcites megarhynchus,0,
@@ -760,7 +760,7 @@ Hierococcyx fugax,0,
 Hierococcyx hyperythrus,2,
 Hierococcyx nisicolor,1,单型种(全);----------------------------------------------------;2024-5-26 厦门天竺山;
 Hierococcyx pectoralis,0,
-Hierococcyx sparverioides,1,单型种(全);----------------------------------------------------;2020-5-26 厦门天竺山;
+Hierococcyx sparverioides,5,单型种(全);----------------------------------------------------;2020-5-26 厦门天竺山;
 Hierococcyx tiganada,0,
 Hierococcyx vagans,0,
 Hierococcyx varius,0,
@@ -770,10 +770,10 @@ Cuculus crassirostris,0,
 Cuculus gularis,0,
 Cuculus lepidus,17,单型种(全);----------------------------------------------------;2026-10-3 印尼伊真火山;
 Cuculus micropterus,1,2个亚种;----------------------------------------------------;2021-4-23 杭州西湖(micropterus);2024-4-29 泉州围头湾(micropterus);2024-6-1 江西婺源湖田(micropterus);
-Cuculus optatus,3,单型种(全);----------------------------------------------------;2023-7-10 新疆冲乎尔村;
+Cuculus optatus,7,单型种(全);----------------------------------------------------;2023-7-10 新疆冲乎尔村;
 Cuculus poliocephalus,1,单型种(全);----------------------------------------------------;2021-5-23 厦门小坪山;
 Cuculus rochii,0,
-Cuculus saturatus,2,长地方水库 33%;
+Cuculus saturatus,6,长地方水库 33%;
 Cuculus solitarius,0,
 Monias benschi,0,
 Mesitornis unicolor,0,
@@ -956,15 +956,15 @@ Treron apicauda,0,
 Treron aromaticus,0,
 Treron australis,0,
 Treron axillaris,0,
-Treron bicinctus,2,
+Treron bicinctus,4,
 Treron calvus,0,
 Treron capellei,0,
 Treron chloropterus,0,
-Treron curvirostra,1,9个亚种;----------------------------------------------------;2019-8-19 新加坡裕廊飞禽公园;;版纳植物园1%;
+Treron curvirostra,5,9个亚种;----------------------------------------------------;2019-8-19 新加坡裕廊飞禽公园;;版纳植物园1%;
 Treron floris,2,forest south of Kisol 30%;Kisol 28%;
 Treron formosae,2,
 Treron fulvicollis,0,
-Treron griseicauda,2,Muara Angke NR 2%;
+Treron griseicauda,0,Muara Angke NR 2%;
 Treron griveaudi,0,
 Treron olax,0,
 Treron oxyurus,0,
@@ -1012,7 +1012,7 @@ Phaps elegans,1,2个亚种;----------------------------------------------------;
 Phaps histrionica,0,
 Geopelia cuneata,1,单型种(全);----------------------------------------------------;2019-8-19 新加坡裕廊飞禽公园;
 Geopelia humeralis,1,4个亚种;----------------------------------------------------;2019-8-19 新加坡裕廊飞禽公园;
-Geopelia maugeus,2,forest south of Kisol 12%;Kisol 8%;
+Geopelia maugeus,0,forest south of Kisol 12%;Kisol 8%;
 Geopelia placida,0,
 Geopelia striata,1,单型种(全);----------------------------------------------------;2018-10-1 台湾高雄卫武营都会公园;2019-8-17 新加坡;2026-10-1 印尼婆罗浮屠;
 Petrophassa albipennis,0,
@@ -1103,7 +1103,7 @@ Ptilinopus arcanus,0,
 Ptilinopus aurantiifrons,1,单型种(全);----------------------------------------------------;2019-8-19 新加坡裕廊飞禽公园;
 Ptilinopus chalcurus,0,
 Ptilinopus chrysogaster,0,
-Ptilinopus cinctus,2,Kisol 20%;forest south of Kisol 7%;
+Ptilinopus cinctus,0,Kisol 20%;forest south of Kisol 7%;
 Ptilinopus coralensis,0,
 Ptilinopus coronulatus,0,Malagufuk village 4%;
 Ptilinopus dohertyi,0,
@@ -1120,7 +1120,7 @@ Ptilinopus insularis,0,
 Ptilinopus iozonus,0,Malagufuk village 38%;
 Ptilinopus layardi,0,斐济Kadavu Island - Papageno Resort 59%;
 Ptilinopus luteovirens,0,斐济 24%;
-Ptilinopus melanospilus,2,forest south of Kisol 50%;Kisol 32%;
+Ptilinopus melanospilus,0,forest south of Kisol 50%;Kisol 32%;
 Ptilinopus mercierii,0,
 Ptilinopus monacha,0,
 Ptilinopus nainus,0,Malagufuk village 5%;
@@ -1257,7 +1257,7 @@ Tribonyx mortierii,0,
 Tribonyx ventralis,0,
 Porzana carolina,17,单型种(全);----------------------------------------------------;2023-4-20 多伦多Thompson公园;
 Porzana fluminea,0,
-Porzana porzana,0,
+Porzana porzana,4,
 Paragallinula angulata,0,
 Gallinula chloropus,1,5个亚种;----------------------------------------------------;2017-12 厦门湿地公园(chloropus);2020-8-4 西藏玛旁雍错(chloropus);2023-7-7 新疆奎屯(chloropus);2024-3-1 四川德阳旌河(chloropus);
 Gallinula comeri,0,
@@ -1303,7 +1303,7 @@ Laterallus rogersi,0,
 Laterallus ruber,0,
 Laterallus spilonota,0,
 Laterallus spiloptera,0,
-Poliolimnas cinereus,2,Muara Angke NR 19%;
+Poliolimnas cinereus,6,Muara Angke NR 19%;
 Megacrex inepta,0,
 Aenigmatolimnas marginalis,0,
 Gallicrex cinerea,1,单型种(全);----------------------------------------------------;2023-6-11 泉州九十九溪;
@@ -1351,7 +1351,7 @@ Recurvirostra andina,0,
 Recurvirostra avosetta,1,单型种(全);----------------------------------------------------;2018-11 泉州南安江崎村;2021-5-17 内蒙古阿拉善月亮湖;2023-7-7 新疆奎屯;
 Recurvirostra novaehollandiae,0,
 Himantopus himantopus,5,单型种(全);----------------------------------------------------;2018-4 泉州南安江崎村;2021-5-16 宁夏石嘴山市沙湖;2023-7-7 新疆奎屯;
-Himantopus leucocephalus,5,单型种(全);----------------------------------------------------;2019-1 新西兰南北岛;
+Himantopus leucocephalus,1,单型种(全);----------------------------------------------------;2019-1 新西兰南北岛;
 Himantopus mexicanus,1,3个亚种;----------------------------------------------------;2022-12-27 古巴萨帕塔(mexicanus);
 Himantopus novaezelandiae,0,
 Ibidorhyncha struthersii,0,
@@ -1444,12 +1444,12 @@ Thinocorus rumicivorus,0,
 Nycticryphes semicollaris,0,
 Rostratula australis,0,
 Rostratula benghalensis,1,单型种(全);----------------------------------------------------;2020-4-17 石狮湿地公园;
-Hydrophasianus chirurgus,5,单型种(全);----------------------------------------------------;2018-11 厦门翔安东埭桥水库;
+Hydrophasianus chirurgus,1,单型种(全);----------------------------------------------------;2018-11 厦门翔安东埭桥水库;
 Jacana jacana,0,
 Jacana spinosa,0,3-20 Estacion Biologica La Selva 2.51%;3-25 Cerro Lodge 1.85%;3-25 Tarcoles--Tour en Bote 61.96%;3-26 PN Carara-Entrada principal 5.86%;
 Microparra capensis,0,
 Irediparra gallinacea,0,
-Metopidius indicus,2,香额湖 80%;
+Metopidius indicus,0,香额湖 80%;
 Actophilornis africanus,0,
 Actophilornis albinucha,0,
 Bartramia longicauda,0,
@@ -1492,7 +1492,7 @@ Gallinago jamesoni,0,
 Gallinago macrodactyla,0,
 Gallinago magellanica,0,
 Gallinago media,0,
-Gallinago megala,5,单型种(全);----------------------------------------------------;2024-4-14 泉州九十九溪;
+Gallinago megala,1,单型种(全);----------------------------------------------------;2024-4-14 泉州九十九溪;
 Gallinago nemoricola,0,
 Gallinago nigripennis,0,
 Gallinago nobilis,0,
@@ -1505,7 +1505,7 @@ Xenus cinereus,1,单型种(全);------------------------------------------------
 Actitis hypoleucos,1,单型种(全);----------------------------------------------------;2018-4-17 泉州南安江崎村;2019-8-18 新加坡巴西立公园;2021-5-16 宁夏石嘴山市沙湖;2022-1-18 海南南渡江;2023-1-9 阿联酋迪拜;2023-7-7 新疆奎屯;2025-2-2 帕劳Malakal岛;2026-10-7 印尼雅加达Taman Wisata Alam Angke公园;
 Actitis macularius,1,单型种(全);----------------------------------------------------;2022-6-18 多伦多Thompson公园;2022-12-25 古巴哈瓦那;
 Phalaropus fulicarius,2,
-Phalaropus lobatus,5,单型种(全);----------------------------------------------------;2021-5-4 泉州淗江;2023-7-8 新疆乌伦古湖;
+Phalaropus lobatus,1,单型种(全);----------------------------------------------------;2021-5-4 泉州淗江;2023-7-8 新疆乌伦古湖;
 Phalaropus tricolor,0,
 Tringa brevipes,1,单型种(全);----------------------------------------------------;2018-10-6 台湾野柳地质公园;2019-9-7 厦门翔安东埭桥水库;2026-10-6 印尼外南梦solong酒店;
 Tringa erythropus,1,单型种(全);----------------------------------------------------;2018-4-17 泉州南安江崎村;
@@ -1564,7 +1564,7 @@ Turnix ocellatus,0,
 Turnix olivii,0,
 Turnix pyrrhothorax,0,
 Turnix suscitator,3,16个亚种;----------------------------------------------------;2022-1-18 海南儋州(blakistoni);2026-10-4 印尼外南梦solong酒店(powelli);
-Turnix sylvaticus,2,
+Turnix sylvaticus,0,
 Turnix tanki,2,
 Turnix varius,0,
 Turnix velox,0,
@@ -1581,15 +1581,15 @@ Cursorius somalensis,0,
 Cursorius temminckii,0,
 Glareola cinerea,0,
 Glareola isabella,0,
-Glareola lactea,4,大盈江 44%;
-Glareola maldivarum,5,单型种(全);----------------------------------------------------;2024-5-5 厦门马銮湾;
-Glareola nordmanni,4,
+Glareola lactea,0,大盈江 44%;
+Glareola maldivarum,1,单型种(全);----------------------------------------------------;2024-5-5 厦门马銮湾;
+Glareola nordmanni,0,
 Glareola nuchalis,0,
 Glareola ocularis,0,
 Glareola pratincola,0,
 Stercorarius antarcticus,0,
 Stercorarius chilensis,0,
-Stercorarius longicaudus,6,
+Stercorarius longicaudus,2,
 Stercorarius maccormicki,0,
 Stercorarius parasiticus,2,
 Stercorarius pomarinus,2,
@@ -1623,7 +1623,7 @@ Rynchops albicollis,0,
 Rynchops flavirostris,0,
 Rynchops niger,0,
 Gygis alba,0,
-Gygis candida,1,3个亚种;----------------------------------------------------;2025-1-31 帕劳Long island公园(candida，蓝嘴基);
+Gygis candida,5,3个亚种;----------------------------------------------------;2025-1-31 帕劳Long island公园(candida，蓝嘴基);
 Gygis microrhyncha,0,
 Anous albivitta,0,
 Anous ceruleus,0,
@@ -1633,7 +1633,7 @@ Anous tenuirostris,0,
 Onychoprion aleuticus,1,单型种(全);----------------------------------------------------;2023-8-26 宁德四礵列岛;
 Onychoprion anaethetus,1,4个亚种;----------------------------------------------------;2021-6-20 漳州古雷(anaethetus);2025-2-1 帕劳rock群岛(anaethetus);
 Onychoprion fuscatus,2,
-Onychoprion lunatus,2,
+Onychoprion lunatus,6,
 Sternula albifrons,1,3个亚种;----------------------------------------------------;2018-4 泉州南安江崎村(sinensis);2023-1-9 阿联酋迪拜(albifrons);
 Sternula antillarum,0,
 Sternula balaenarum,0,
@@ -1727,7 +1727,7 @@ Larus vegae,1,单型种（全）;-----------------------------------------------
 Eurypyga helias,1,3个亚种;----------------------------------------------------;2022-7-3 多伦多动物园;
 Rhynochetos jubatus,0,
 Phaethon aethereus,0,
-Phaethon lepturus,5,6个亚种;----------------------------------------------------;2025-1-31 帕劳rock群岛(dorotheae);
+Phaethon lepturus,1,6个亚种;----------------------------------------------------;2025-1-31 帕劳rock群岛(dorotheae);
 Phaethon rubricauda,2,
 Gavia adamsii,2,
 Gavia arctica,2,
@@ -1774,7 +1774,7 @@ Thalassarche eremita,0,
 Thalassarche melanophris,0,
 Thalassarche salvini,1,单型种(全);----------------------------------------------------;2019-2-1 新西兰凯库拉;
 Oceanites gracilis,0,
-Oceanites oceanicus,4,
+Oceanites oceanicus,0,
 Oceanites pincoyae,0,
 Nesofregetta fuliginosa,0,
 Garrodia nereis,0,
@@ -1840,7 +1840,7 @@ Puffinus boydi,0,
 Puffinus bryani,0,
 Puffinus elegans,0,
 Puffinus gavia,0,奥克兰Hauraki Gulf Pelagic 83%;
-Puffinus heinrothi,0,
+Puffinus heinrothi,4,
 Puffinus huttoni,1,单型种(全);----------------------------------------------------;2019-2-1 新西兰凯库拉;
 Puffinus lherminieri,0,
 Puffinus myrtae,0,
@@ -1858,7 +1858,7 @@ Pelecanoides urinatrix,0,奥克兰Hauraki Gulf Pelagic 58%;
 Halobaena caerulea,0,
 Pachyptila belcheri,0,
 Pachyptila crassirostris,0,
-Pachyptila desolata,0,
+Pachyptila desolata,4,
 Pachyptila macgillivrayi,0,
 Pachyptila salvini,0,
 Pachyptila turtur,0,奥克兰Hauraki Gulf Pelagic 77%;
@@ -1900,10 +1900,10 @@ Pterodroma sandwichensis,0,
 Pterodroma solandri,2,
 Pterodroma ultima,0,
 Anastomus lamelligerus,0,
-Anastomus oscitans,6,版纳植物园18%;
+Anastomus oscitans,2,版纳植物园18%;
 Leptoptilos crumenifer,1,单型种(全);----------------------------------------------------;2018-5-26 北京动物园;2019-8-19 新加坡裕廊飞禽公园;
 Leptoptilos dubius,0,
-Leptoptilos javanicus,5,单型种(全);----------------------------------------------------;2019-8-19 新加坡裕廊飞禽公园;2026-10-5 印尼爪哇Alas purwo国家公园;
+Leptoptilos javanicus,1,单型种(全);----------------------------------------------------;2019-8-19 新加坡裕廊飞禽公园;2026-10-5 印尼爪哇Alas purwo国家公园;
 Mycteria americana,1,单型种(全);----------------------------------------------------;2022-12-26 古巴萨帕塔;
 Mycteria cinerea,1,单型种(全);----------------------------------------------------;2026-10-7 印尼雅加达Taman Wisata Alam Angke公园;
 Mycteria ibis,1,单型种(全);----------------------------------------------------;2017-12-23 厦门中山动物园;
@@ -1919,9 +1919,9 @@ Ciconia maguari,0,
 Ciconia microscelis,0,
 Ciconia nigra,3,单型种(全);----------------------------------------------------;2019-8-19 新加坡裕廊飞禽公园;2023-7-6 新疆玛纳斯河谷;2023-12-9 江西永修九合乡;
 Ciconia stormi,0,
-Fregata andrewsi,6,圣诞岛：44%;
+Fregata andrewsi,2,圣诞岛：44%;
 Fregata aquila,0,
-Fregata ariel,5,3个亚种;----------------------------------------------------;2020-6-14 漳州古雷(ariel);
+Fregata ariel,1,3个亚种;----------------------------------------------------;2020-6-14 漳州古雷(ariel);
 Fregata magnificens,1,2个亚种;----------------------------------------------------;2022-12-25 古巴哈瓦那(rothschildi);
 Fregata minor,2,Saporkren (village area) 10%;
 Papasula abbotti,0,
@@ -1929,14 +1929,14 @@ Morus bassanus,0,
 Morus capensis,0,
 Morus serrator,1,单型种(全);----------------------------------------------------;2019-1-17 新西兰库克海峡;
 Sula brewsteri,0,哥斯达黎加Cocos岛 56%;
-Sula dactylatra,6,
+Sula dactylatra,2,
 Sula granti,0,
-Sula leucogaster,6,
+Sula leucogaster,2,
 Sula nebouxii,0,
-Sula sula,6,
+Sula sula,2,
 Sula variegata,0,
 Anhinga anhinga,0,3-20 Estacion Biologica La Selva 5.31%;3-25 Tarcoles--Tour en Bote 74.46%;
-Anhinga melanogaster,5,单型种(全);----------------------------------------------------;2026-10-7 印尼雅加达Taman Wisata Alam Angke公园;
+Anhinga melanogaster,1,单型种(全);----------------------------------------------------;2026-10-7 印尼雅加达Taman Wisata Alam Angke公园;
 Anhinga novaehollandiae,0,
 Anhinga rufa,0,
 Microcarbo africanus,0,
@@ -2016,7 +2016,7 @@ Pelecanus crispus,3,单型种(全);---------------------------------------------
 Pelecanus erythrorhynchos,1,单型种(全);----------------------------------------------------;2019-8-19 新加坡裕廊飞禽公园;2022-12-26 古巴萨帕塔;
 Pelecanus occidentalis,1,2个亚种;----------------------------------------------------;2022-12-24 古巴哈瓦那(carolinensis);
 Pelecanus onocrotalus,3,单型种(全);----------------------------------------------------;2018-1-7 珠海长隆海洋王国;
-Pelecanus philippensis,7,单型种(全);----------------------------------------------------;2019-8-19 新加坡裕廊飞禽公园;
+Pelecanus philippensis,3,单型种(全);----------------------------------------------------;2019-8-19 新加坡裕廊飞禽公园;
 Pelecanus rufescens,1,单型种(全);----------------------------------------------------;2018-1-7 珠海长隆海洋王国;2019-8-19 新加坡裕廊飞禽公园;
 Pelecanus thagus,0,
 Tigriornis leucolopha,0,
@@ -2209,7 +2209,7 @@ Batrachostomus chaseni,0,
 Batrachostomus cornutus,0,
 Batrachostomus harterti,0,
 Batrachostomus hodgsoni,0,
-Batrachostomus javensis,0,
+Batrachostomus javensis,2,
 Batrachostomus mixtus,0,
 Batrachostomus moniliger,0,
 Batrachostomus poliolophus,0,
@@ -2245,7 +2245,7 @@ Cypseloides storeri,0,
 Hirundapus caudacutus,1,2个亚种;----------------------------------------------------;2025-10-18 厦门天竺山(caudacutus);
 Hirundapus celebensis,0,
 Hirundapus cochinchinensis,2,
-Hirundapus giganteus,2,
+Hirundapus giganteus,0,
 Mearnsia novaeguineae,0,Malagufuk village 20%;
 Mearnsia picina,0,
 Rhaphidura leucopygialis,0,
@@ -2293,7 +2293,7 @@ Apus berliozi,0,
 Apus bradfieldi,0,
 Apus caffer,0,
 Apus horus,0,
-Apus niansae,4,
+Apus niansae,0,
 Apus pacificus,1,5个亚种;----------------------------------------------------;2020-7-25 拉萨布达拉宫广场(salimalii，青藏白腰);2021-5-16 宁夏石嘴山市沙湖(kanoi);2021-11-11 厦门园博园(pacificus);
 Apus pallidus,1,3个亚种;----------------------------------------------------;2023-1-9 阿联酋迪拜(pallidus);
 Apus unicolor,0,
@@ -2319,7 +2319,7 @@ Aerodramus hirundinaceus,0,
 Aerodramus infuscatus,0,
 Aerodramus inquietus,0,
 Aerodramus leucophaeus,0,
-Aerodramus maximus,2,Muara Angke NR 2%;
+Aerodramus maximus,0,Muara Angke NR 2%;
 Aerodramus mearnsi,0,
 Aerodramus nuditarsus,0,
 Aerodramus orientalis,0,
@@ -2331,7 +2331,7 @@ Aerodramus spodiopygius,0,斐济恩加梅阿岛（Taveuni）83%;
 Aerodramus terraereginae,0,
 Aerodramus unicolor,0,
 Aerodramus vanikorensis,2,Malagufuk village 37%;
-Aerodramus vulcanorum,0,
+Aerodramus vulcanorum,2,
 Aerodramus whiteheadi,0,
 Florisuga fusca,0,
 Florisuga mellivora,0,3-19 Donde Cope 90.06%;3-19 Tirimbina Rainforest 23.51%;3-20 Estacion Biologica La Selva 13.21%;3-21 Arenal Observatory Lodge 32.87%;3-22 Arenal Observatory Lodge--access rd 11.44%;
@@ -2741,7 +2741,7 @@ Ninox rotiensis,0,
 Ninox rudolfi,0,
 Ninox rufa,0,Malagufuk village 5%;
 Ninox rumseyi,0,
-Ninox scutulata,2,版纳植物园10%;
+Ninox scutulata,0,版纳植物园10%;
 Ninox spilocephala,0,
 Ninox spilonotus,0,
 Ninox squamipila,0,
@@ -2772,7 +2772,7 @@ Glaucidium albertinum,0,
 Glaucidium bolivianum,0,
 Glaucidium brasilianum,0,3-18 Hotel Bougainvillea 10.45%;3-25 Cerro Lodge 27.14%;3-25 Tarcoles--Tour en Bote 7.15%;3-26 PN Carara-Entrada principal 4.33%;
 Glaucidium capense,0,
-Glaucidium castanopterum,0,
+Glaucidium castanopterum,2,
 Glaucidium castanotum,0,
 Glaucidium costaricanum,0,
 Glaucidium cuculoides,1,8个亚种;----------------------------------------------------;2019-4-14 厦门大学(whitelyi);2022-1-20 海南尖峰岭(persimile);
@@ -2796,7 +2796,7 @@ Glaucidium sjostedti,0,
 Glaucidium tephronotum,0,
 Otus alfredi,2,
 Otus alius,0,
-Otus angelinae,0,
+Otus angelinae,2,
 Otus bakkamoena,0,
 Otus balli,0,
 Otus beccarii,0,
@@ -2936,7 +2936,7 @@ Strix occidentalis,0,
 Strix ocellata,0,
 Strix rufipes,0,
 Strix sartorii,0,
-Strix seloputo,2,
+Strix seloputo,0,
 Strix uralensis,1,11个亚种;----------------------------------------------------;2026-2-11 内蒙古乌尔旗汗(daurica);
 Strix varia,1,单型种(全);----------------------------------------------------;2022-10-30 多伦多Downsview公园;
 Strix virgata,0,3-18 Hotel Bougainvillea 9.48%;3-24 Curi-Cancha Refugio de Vida Silvestre 16.82%;3-24 Reserva Bosque Nuboso Monteverde 2.24%;
@@ -3011,7 +3011,7 @@ Circaetus spectabilis,0,
 Stephanoaetus coronatus,0,
 Nisaetus alboniger,0,
 Nisaetus bartelsi,1,单型种(全);----------------------------------------------------;2026-10-3 印尼伊真火山;
-Nisaetus cirrhatus,2,
+Nisaetus cirrhatus,0,
 Nisaetus floris,2,forest south of Kisol 26%;Kisol 36%;
 Nisaetus kelaarti,0,
 Nisaetus lanceolatus,0,
@@ -3023,7 +3023,7 @@ Spizaetus isidori,0,
 Spizaetus melanoleucus,0,
 Spizaetus ornatus,0,3-21 Arenal Observatory Lodge 2.15%;3-24 Reserva Bosque Nuboso Monteverde 1.72%;3-28 Savegre Hotel 3.63%;
 Spizaetus tyrannus,0,3-21 Arenal Observatory Lodge 2.73%;
-Lophotriorchis kienerii,2,
+Lophotriorchis kienerii,0,
 Polemaetus bellicosus,0,
 Lophaetus occipitalis,0,
 Ictinaetus malaiensis,1,2个亚种;----------------------------------------------------;2019-4-27 厦门同安杉际内(malaiensis);
@@ -3134,13 +3134,13 @@ Haliaeetus leucocephalus,1,2个亚种;------------------------------------------
 Haliaeetus leucoryphus,0,
 Haliaeetus pelagicus,1,单型种(全);----------------------------------------------------;2023-5-21 多伦多动物园;
 Icthyophaga humilis,0,
-Icthyophaga ichthyaetus,2,
+Icthyophaga ichthyaetus,0,
 Icthyophaga leucogaster,3,单型种(全);----------------------------------------------------;2019-8-17 新加坡鱼尾狮公园;2026-10-5 印尼爪哇Alas purwo国家公园;
 Icthyophaga sanfordi,0,
 Icthyophaga vocifer,0,
 Icthyophaga vociferoides,0,
 Butastur indicus,1,单型种(全);----------------------------------------------------;2020-4-1 厦门田头村仙景;
-Butastur liventer,2,
+Butastur liventer,0,
 Butastur rufipennis,0,
 Butastur teesa,0,
 Ictinia mississippiensis,0,
@@ -3211,14 +3211,14 @@ Apaloderma aequatoriale,0,
 Apaloderma narina,0,
 Apaloderma vittatum,0,
 Apalharpactes mackloti,0,
-Apalharpactes reinwardtii,0,
+Apalharpactes reinwardtii,2,
 Harpactes ardens,0,
 Harpactes diardii,0,
 Harpactes duvaucelii,0,
 Harpactes erythrocephalus,1,9个亚种;------------------------------------------------------;2019-4-7 福州森林公园(yamakanensis);2022-1-19 海南尖峰岭(hainanus);
 Harpactes fasciatus,0,
 Harpactes kasumba,0,
-Harpactes oreskios,2,
+Harpactes oreskios,0,
 Harpactes orrhophaeus,0,
 Harpactes wardi,0,
 Harpactes whiteheadi,0,Kinabalu Park--HQ area 24%;Kinabalu Park--Power Station Road 26%;Kinabalu Park--Summit trail 2%;
@@ -3299,7 +3299,7 @@ Bycanistes cylindricus,0,
 Bycanistes fistulator,0,
 Bycanistes subcylindricus,0,
 Rhinoplax vigil,0,
-Buceros bicornis,7,单型种(全);----------------------------------------------------;2017-12-23 厦门中山动物园;2019-8-19 新加坡裕廊飞禽公园;
+Buceros bicornis,3,单型种(全);----------------------------------------------------;2017-12-23 厦门中山动物园;2019-8-19 新加坡裕廊飞禽公园;
 Buceros hydrocorax,0,
 Buceros rhinoceros,0,
 Anorrhinus austeni,1,单型种(全);----------------------------------------------------;2018-4-8 湖南长沙动物园;
@@ -3310,7 +3310,7 @@ Ocyceros gingalensis,0,
 Ocyceros griseus,0,
 Anthracoceros albirostris,1,2个亚种(全);------------------------------------------------------;2019-8-18 新加坡巴西立公园(albirostris);2026-10-4 印尼外南梦巴鲁兰国家公园(convexus);
 Anthracoceros coronatus,0,
-Anthracoceros malayanus,5,单型种(全);----------------------------------------------------;2019-8-19 新加坡裕廊飞禽公园;
+Anthracoceros malayanus,1,单型种(全);----------------------------------------------------;2019-8-19 新加坡裕廊飞禽公园;
 Anthracoceros marchei,0,
 Anthracoceros montani,0,
 Aceros nipalensis,0,
@@ -3406,7 +3406,7 @@ Corythornis madagascariensis,0,
 Corythornis vintsioides,0,
 Alcedo atthis,1,7个亚种;------------------------------------------------------;2017-12 厦门湿地公园(bengalensis);2022-1-19 海南儋州(bengalensis);2023-1-13 阿联酋乌姆盖万(ispida);2025-7-30 大理古城南水库(bengalensis);
 Alcedo coerulescens,1,单型种(全);----------------------------------------------------;2026-10-7 印尼雅加达Taman Wisata Alam Angke公园;
-Alcedo euryzona,0,利曼山Javan Blue Kingfisher Site 81%;
+Alcedo euryzona,2,利曼山Javan Blue Kingfisher Site 81%;
 Alcedo hercules,1,单型种(全);----------------------------------------------------;2022-1-1 三明明溪;
 Alcedo meninting,0,Muara Angke NR 10%;
 Alcedo peninsulae,0,
@@ -3429,7 +3429,7 @@ Ceyx melanurus,0,
 Ceyx mulcatus,0,
 Ceyx nigromaxilla,0,
 Ceyx pusillus,0,
-Ceyx rufidorsa,2,
+Ceyx rufidorsa,0,
 Ceyx sacerdotis,0,
 Ceyx sangirensis,0,
 Ceyx solitarius,0,Malagufuk village 22%;
@@ -3444,7 +3444,7 @@ Chloroceryle aenea,0,3-25 Tarcoles--Tour en Bote 49.75%;
 Chloroceryle amazona,0,3-19 Tirimbina Rainforest 20.94%;3-20 Estacion Biologica La Selva 6.93%;3-21 Arenal Observatory Lodge 2.24%;3-22 Arenal Observatory Lodge--access rd 7.16%;3-25 Tarcoles--Tour en Bote 50.03%;
 Chloroceryle americana,0,3-19 Donde Cope 29.02%;3-19 Tirimbina Rainforest 15.40%;3-20 Estacion Biologica La Selva 12.10%;3-21 Arenal Observatory Lodge 1.85%;3-22 Arenal Observatory Lodge--access rd 5.73%;3-25 Tarcoles--Tour en Bote 72.96%;3-26 PN Carara-Entrada principal 11.49%;
 Chloroceryle inda,0,
-Lacedo pulchella,2,Ijen--main road 1%;
+Lacedo pulchella,0,Ijen--main road 1%;
 Pelargopsis amauroptera,0,
 Pelargopsis capensis,0,
 Pelargopsis melanorhyncha,0,
@@ -3585,7 +3585,7 @@ Psilopogon auricularis,0,
 Psilopogon australis,1,单型种(全);----------------------------------------------------;2026-10-5 印尼爪哇Alas purwo国家公园;
 Psilopogon chersonesus,0,
 Psilopogon chrysopogon,0,
-Psilopogon corvinus,0,
+Psilopogon corvinus,2,
 Psilopogon cyanotis,2,版纳植物园2%;
 Psilopogon duvaucelii,0,
 Psilopogon eximius,0,Mount Trusmadi 36%;
@@ -3756,11 +3756,11 @@ Sasia abnormis,0,
 Sasia ochracea,2,版纳植物园3%;
 Nesoctites micromegas,0,
 Hemicircus canente,0,
-Hemicircus concretus,2,
+Hemicircus concretus,0,
 Micropternus brachyurus,1,10个亚种;----------------------------------------------------;2019-4-27 厦门同安杉际内(fokiensis);2019-8-18 新加坡巴西立公园(badius);
 Meiglyptes grammithorax,0,
 Meiglyptes jugularis,0,
-Meiglyptes tristis,0,
+Meiglyptes tristis,2,
 Meiglyptes tukki,0,
 Gecinulus grantia,2,
 Gecinulus rafflesii,0,
@@ -3802,7 +3802,7 @@ Campethera tullbergi,0,
 Mulleripicus fuliginosus,0,
 Mulleripicus fulvus,0,
 Mulleripicus funebris,0,
-Mulleripicus pulverulentus,2,
+Mulleripicus pulverulentus,0,
 Dryocopus hodgei,0,
 Dryocopus javensis,0,
 Dryocopus lineatus,0,3-18 Hotel Bougainvillea 7.77%;3-19 Tirimbina Rainforest 11.56%;3-20 Estacion Biologica La Selva 6.28%;3-21 Arenal Observatory Lodge 10.92%;3-25 Cerro Lodge 12.47%;3-25 Tarcoles--Tour en Bote 6.85%;3-26 PN Carara-Entrada principal 5.21%;
@@ -3900,7 +3900,7 @@ Picoides tridactylus,1,8个亚种;----------------------------------------------
 Yungipicus canicapillus,1,11个亚种;----------------------------------------------------;2022-1-1 三明明溪(kaleensis);2022-1-20 海南尖峰岭(swinhoei);2023-12-8 江西永修云居山;2024-3-2 四川唐家河(scintilliceps);2025-7-28 大理苍山(kaleensis);
 Yungipicus kizuki,0,
 Yungipicus maculatus,0,
-Yungipicus moluccensis,2,Muara Angke NR 65%;
+Yungipicus moluccensis,0,Muara Angke NR 65%;
 Yungipicus nanus,0,
 Yungipicus ramsayi,0,
 Yungipicus temminckii,0,
@@ -3923,7 +3923,7 @@ Dendropicos obsoletus,0,
 Dendropicos poecilolaemus,0,
 Dendropicos spodocephalus,0,
 Dendropicos stierlingi,0,
-Dendrocopos analis,2,Muara Angke NR 50%;
+Dendrocopos analis,0,Muara Angke NR 50%;
 Dendrocopos assimilis,0,
 Dendrocopos atratus,2,来凤山森林公园5%;
 Dendrocopos darjellensis,2,;来凤山森林公园1%;
@@ -3985,12 +3985,12 @@ Daptrius megalopterus,0,
 Polihierax semitorquatus,0,
 Microhierax caerulescens,2,
 Microhierax erythrogenys,0,
-Microhierax fringillarius,4,Ijen--main road 1%;
+Microhierax fringillarius,0,Ijen--main road 1%;
 Microhierax latifrons,2,Menanggol River 16%;
 Microhierax melanoleucos,3,单型种(全);----------------------------------------------------;2024-6-2 江西婺源察关村;
 Neohierax insignis,0,
 Falco alopex,0,
-Falco amurensis,5,单型种(全);----------------------------------------------------;2025-10-26 厦门田头村;
+Falco amurensis,1,单型种(全);----------------------------------------------------;2025-10-26 厦门田头村;
 Falco araeus,0,
 Falco ardosiaceus,0,
 Falco berigora,0,
@@ -4011,8 +4011,8 @@ Falco hypoleucos,0,
 Falco jugger,0,
 Falco longipennis,0,
 Falco mexicanus,0,
-Falco moluccensis,2,Muara Angke NR 1%;forest south of Kisol 6%;
-Falco naumanni,4,
+Falco moluccensis,0,Muara Angke NR 1%;forest south of Kisol 6%;
+Falco naumanni,0,
 Falco newtoni,0,
 Falco novaeseelandiae,1,单型种(全);----------------------------------------------------;2019-1-28 新西兰南岛Clay Cliffs;
 Falco peregrinus,1,18个亚种;----------------------------------------------------;2021-1-16 石狮湿地公园(japonensis);2022-6-9 多伦多市中心(anatum);2022-12-24 古巴哈瓦那(anatum);
@@ -4023,7 +4023,7 @@ Falco rupicolus,0,
 Falco rusticolus,0,
 Falco severus,0,
 Falco sparverius,1,17个亚种;----------------------------------------------------;2022-9-11 多伦多Thompson公园(paulus);2022-12-26 古巴萨帕塔(sparverioides，古巴亚种);
-Falco subbuteo,7,2个亚种;----------------------------------------------------;2019-10-4 广西北海冠头岭(subbuteo);
+Falco subbuteo,3,2个亚种;----------------------------------------------------;2019-10-4 广西北海冠头岭(subbuteo);
 Falco subniger,0,
 Falco tinnunculus,1,11个亚种;----------------------------------------------------;2018-10-2 台湾垦丁(intertinctus);2019-10-2 广西北海冠头岭(intertinctus);2020-7-31 西藏珠峰公园(intertinctus);2021-5-14 宁夏银川黄河(intertinctus);2022-1-10 阿联酋迪拜(rupicolaeformis);2023-7-6 乌鲁木齐(intertinctus);
 Falco vespertinus,0,
@@ -4361,7 +4361,7 @@ Loriculus exilis,0,
 Loriculus flosculus,2,
 Loriculus galgulus,1,单型种(全);----------------------------------------------------;2019-8-19 新加坡裕廊飞禽公园;
 Loriculus philippensis,0,
-Loriculus pusillus,0,
+Loriculus pusillus,2,
 Loriculus sclateri,0,
 Loriculus stigmatus,0,
 Loriculus tener,0,
@@ -4448,7 +4448,7 @@ Corydon sumatranus,2,
 Psarisomus dalhousiae,3,5个亚种;----------------------------------------------------;2019-5-7 香港公园尤德观鸟园;;来凤山森林公园1%;版纳植物园1%;
 Sarcophanops samarensis,0,
 Sarcophanops steerii,0,
-Eurylaimus javanicus,2,
+Eurylaimus javanicus,0,
 Eurylaimus ochromalus,0,
 Cymbirhynchus affinis,0,
 Cymbirhynchus macrorhynchos,0,
@@ -6204,7 +6204,7 @@ Cinclosoma punctatum,0,
 Pericrocotus albifrons,0,
 Pericrocotus brevirostris,2,长地方水库 44%;紫溪山 11%;
 Pericrocotus cantonensis,3,单型种(全);----------------------------------------------------;2021-4-24 杭州植物园;
-Pericrocotus cinnamomeus,2,Muara Angke NR 25%;
+Pericrocotus cinnamomeus,0,Muara Angke NR 25%;
 Pericrocotus divaricatus,1,单型种(全);----------------------------------------------------;2020-5-8 厦门虎头山公园;
 Pericrocotus erythropygius,0,
 Pericrocotus ethologus,2,长地方水库 22%;大理苍山--清碧溪12%;紫溪山 41%;
@@ -6269,7 +6269,7 @@ Lalage melanoptera,0,
 Lalage melaschistos,1,4个亚种;----------------------------------------------------;2019-9-30 厦门植物园(intermedia);
 Lalage moesta,0,
 Lalage newtoni,0,
-Lalage nigra,2,Muara Angke NR 22%;
+Lalage nigra,0,Muara Angke NR 22%;
 Lalage polioptera,2,
 Lalage sharpei,0,
 Lalage sueurii,1,单型种(全);----------------------------------------------------;2026-10-2 印尼爪哇伊真火山山脚;
@@ -6483,14 +6483,14 @@ Falcunculus whitei,0,
 Oreocharis arfaki,0,
 Paramythia montium,0,
 Paramythia olivacea,0,
-Pteruthius aenobarbus,0,
+Pteruthius aenobarbus,2,
 Pteruthius aeralatus,1,8个亚种;----------------------------------------------------;2022-1-2 三明峨眉峰(ricketti);2025-7-14 昆明西山(ricketti);
-Pteruthius flaviscapis,0,Ijen--main road 21%;
+Pteruthius flaviscapis,2,Ijen--main road 21%;
 Pteruthius intermedius,0,
 Pteruthius melanotis,0,苏典 45%;长地方水库 55%;
 Pteruthius rufiventer,0,
 Pteruthius xanthochlorus,3,4个亚种;----------------------------------------------------;2024-3-2 四川唐家河(pallidus，白眶);
-Erpornis zantholeuca,5,8个亚种;----------------------------------------------------;2019-4-5 福州森林公园(griseiloris);2022-1-19 海南尖峰岭(tyrannulus);
+Erpornis zantholeuca,1,8个亚种;----------------------------------------------------;2019-4-5 福州森林公园(griseiloris);2022-1-19 海南尖峰岭(tyrannulus);
 Cyclarhis gujanensis,0,3-18 Hotel Bougainvillea 3.22%;3-19 La Paz Waterfall Gardens 2.17%;3-24 Curi-Cancha Refugio de Vida Silvestre 7.77%;3-24 Reserva Bosque Nuboso Monteverde 2.59%;3-25 Tarcoles--Tour en Bote 17.57%;3-28 Savegre Hotel 12.69%;
 Cyclarhis nigrirostris,0,
 Hylophilus amaurocephalus,0,
@@ -6567,7 +6567,7 @@ Oriolus chlorocephalus,0,
 Oriolus consanguineus,0,
 Oriolus consobrinus,0,
 Oriolus crassirostris,0,
-Oriolus cruentus,0,
+Oriolus cruentus,2,
 Oriolus decipiens,0,
 Oriolus finschi,0,
 Oriolus flavocinctus,0,
@@ -6696,7 +6696,7 @@ Rhipidura opistherythra,0,
 Rhipidura perlata,0,
 Rhipidura personata,0,斐济Kadavu Island - Papageno Resort 53%;
 Rhipidura phasiana,0,
-Rhipidura phoenicura,0,
+Rhipidura phoenicura,2,
 Rhipidura rennelliana,0,
 Rhipidura rufidorsa,0,Malagufuk village 3%;
 Rhipidura rufifrons,0,
@@ -6720,7 +6720,7 @@ Dicrurus adsimilis,0,
 Dicrurus aeneus,1,3个亚种;----------------------------------------------------;2018-10-1 台湾高雄卫武营都会公园(braunianus);2022-1-20 海南尖峰岭(aeneus);
 Dicrurus aldabranus,0,
 Dicrurus andamanensis,0,
-Dicrurus annectens,2,版纳植物园1%;
+Dicrurus annectens,0,版纳植物园1%;
 Dicrurus atripennis,0,
 Dicrurus balicassius,0,
 Dicrurus bracteatus,0,Malagufuk village 5%;
@@ -6739,7 +6739,7 @@ Dicrurus modestus,0,
 Dicrurus montanus,0,
 Dicrurus palawanensis,0,
 Dicrurus paradiseus,1,13个亚种;----------------------------------------------------;2019-8-20 新加坡植物园(platurus);2022-1-19 海南尖峰岭(johni);
-Dicrurus remifer,2,版纳植物园3%;
+Dicrurus remifer,0,版纳植物园3%;
 Dicrurus sharpei,0,
 Dicrurus striatus,0,
 Dicrurus sumatranus,0,
@@ -6750,8 +6750,8 @@ Hypothymis azurea,1,23个亚种;------------------------------------------------
 Hypothymis coelestis,0,
 Hypothymis helenae,0,
 Hypothymis puella,0,
-Terpsiphone affinis,2,版纳植物园4%;
-Terpsiphone atrocaudata,1,3个亚种;----------------------------------------------------;2020-4-25 厦门天竺山公园(atrocaudata，北方);
+Terpsiphone affinis,0,版纳植物园4%;
+Terpsiphone atrocaudata,5,3个亚种;----------------------------------------------------;2020-4-25 厦门天竺山公园(atrocaudata，北方);
 Terpsiphone atrochalybeia,0,
 Terpsiphone batesi,0,
 Terpsiphone bedfordi,0,
@@ -6950,7 +6950,7 @@ Dendrocitta vagabunda,2,
 Cissa chinensis,3,5个亚种;----------------------------------------------------;2018-11-25 上海动物园;
 Cissa hypoleuca,2,
 Cissa jefferyi,2,
-Cissa thalassina,0,
+Cissa thalassina,2,
 Urocissa caerulea,1,单型种(全);----------------------------------------------------;2018-10-7 台北动物园;
 Urocissa erythroryncha,1,5个亚种;----------------------------------------------------;2017-12 厦门湿地公园(erythroryncha);2021-4-24 杭州植物园(erythroryncha);2024-3-2 四川唐家河(erythroryncha);
 Urocissa flavirostris,1,4个亚种;----------------------------------------------------;2020-7-27 西藏羊卓雍措山路(flavirostris);2020-8-2 西藏吉隆镇扎村(cucullata);
@@ -7273,7 +7273,7 @@ Plocealauda microptera,0,
 Mirafra albicauda,0,
 Mirafra cheniana,0,
 Mirafra cordofanica,0,
-Mirafra javanica,2,
+Mirafra javanica,0,
 Mirafra passerina,0,
 Mirafra pulpa,0,
 Mirafra williamsi,0,
@@ -7299,7 +7299,7 @@ Spizocorys obbiensis,0,
 Spizocorys personata,0,
 Spizocorys sclateri,0,
 Spizocorys starki,0,
-Alauda arvensis,5,11个亚种;----------------------------------------------------;2024-12-1 厦门马銮湾(intermedia，东北亚);
+Alauda arvensis,1,11个亚种;----------------------------------------------------;2024-12-1 厦门马銮湾(intermedia，东北亚);
 Alauda gulgula,1,13个亚种;----------------------------------------------------;2018-10-4 台湾花莲七星潭(wattersi);2019-4 厦门翔安七星礁(coelivox);2020-7-27 西藏雄色寺山脚(inopinata);
 Alauda leucoptera,0,
 Alauda razae,0,
@@ -7412,7 +7412,7 @@ Apalis rufogularis,0,
 Apalis sharpii,0,
 Apalis stronachi,0,
 Apalis thoracica,0,
-Orthotomus atrogularis,2,版纳植物园26%;
+Orthotomus atrogularis,0,版纳植物园26%;
 Orthotomus castaneiceps,0,
 Orthotomus chaktomuk,0,
 Orthotomus chloronotus,0,
@@ -7432,7 +7432,7 @@ Prinia cinereocapilla,0,
 Prinia cooki,0,
 Prinia crinigera,2,
 Prinia erythroptera,0,
-Prinia familiaris,2,Muara Angke NR 65%;
+Prinia familiaris,0,Muara Angke NR 65%;
 Prinia flavicans,0,
 Prinia flaviventris,1,7个亚种;----------------------------------------------------;2018-4 厦门五缘湾湿地公园(sonitans，华南，淡黄腹);2022-1-23 海南三亚鹿回头(sonitans，华南，淡黄腹);
 Prinia fluviatilis,0,
@@ -7444,7 +7444,7 @@ Prinia khasiana,0,
 Prinia lepida,1,4个亚种;----------------------------------------------------;2023-1-9 阿联酋迪拜(carpenteri);
 Prinia maculosa,0,
 Prinia molleri,0,
-Prinia polychroa,2,
+Prinia polychroa,0,
 Prinia rocki,0,
 Prinia rufescens,2,版纳植物园1%;
 Prinia rufifrons,0,
@@ -7592,13 +7592,13 @@ Robsonius sorsogonensis,0,
 Robsonius thompsoni,0,
 Helopsaltes amnicola,0,
 Helopsaltes certhiola,1,5个亚种;----------------------------------------------------;2021-11-7 厦门杏林湾;
-Helopsaltes fasciolatus,2,
-Helopsaltes ochotensis,17,单型种(全);----------------------------------------------------;2026-9-9 厦门杏林湾;
-Helopsaltes pleskei,2,
+Helopsaltes fasciolatus,6,
+Helopsaltes ochotensis,21,单型种(全);----------------------------------------------------;2026-9-9 厦门杏林湾;
+Helopsaltes pleskei,6,
 Helopsaltes pryeri,2,
 Locustella accentor,2,Kinabalu Park--Summit trail 40%;Kinabalu Park--Laban Rata 58%;
 Locustella alfredi,0,
-Locustella alishanensis,0,
+Locustella alishanensis,2,大雪山--小雪山莊(49/50K)全區 22% 4-8月;
 Locustella castanea,0,
 Locustella caudata,0,
 Locustella chengi,0,
@@ -7611,7 +7611,7 @@ Locustella lanceolata,1,2个亚种;---------------------------------------------
 Locustella luscinioides,0,
 Locustella luteoventris,1,单型种(全);----------------------------------------------------;2024-5-1 三明峨眉峰;
 Locustella major,0,
-Locustella mandelli,1,2个亚种;----------------------------------------------------;2020-03-14 厦门天竺山公园(melanorhyncha);
+Locustella mandelli,5,2个亚种;----------------------------------------------------;2020-03-14 厦门天竺山公园(melanorhyncha);
 Locustella montis,1,2个亚种;----------------------------------------------------;2026-10-3 印尼伊真火山(montis，爪哇);
 Locustella musculus,0,
 Locustella naevia,0,
@@ -7758,7 +7758,7 @@ Leptopoecile sophiae,0,
 Psaltriparus minimus,0,
 Aegithalos caudatus,1,17个亚种;----------------------------------------------------;2019-10-12 黑龙江省植物园(caudatus);2026-2-12 内蒙古乌尔旗汉(caudatus);
 Aegithalos concinnus,1,7个亚种;----------------------------------------------------;2018-2 莆田东圳水渠(concinnus，黑眉);2020-11-1 西安陕西宾馆(concinnus，黑眉);2023-11-18 南京红山动物园(concinnus，黑眉);2024-3-1 四川德阳旌河(talifuensis，黑眉);2025-7-15 昆明西山(talifuensis，黑眉);
-Aegithalos exilis,0,
+Aegithalos exilis,2,
 Aegithalos fuliginosus,1,单型种(全);----------------------------------------------------;2024-3-2 四川唐家河;
 Aegithalos glaucogularis,1,2个亚种(全);----------------------------------------------------;2020-11-22 北京动物园(vinaceus);2021-5-15 宁夏石嘴山大武口森林公园(vinaceus);2023-11-18 苏州虎丘湿地公园(glaucogularis);
 Aegithalos iouschistos,1,4个亚种;----------------------------------------------------;2025-7-29 大理苍山(bonvaloti);
@@ -7976,7 +7976,7 @@ Pycnonotus leucotis,1,2个亚种;-----------------------------------------------
 Pycnonotus luteolus,0,
 Pycnonotus nigricans,0,
 Pycnonotus penicillatus,0,
-Pycnonotus plumosus,2,Muara Angke NR 1%;
+Pycnonotus plumosus,0,Muara Angke NR 1%;
 Pycnonotus porphyreus,0,
 Pycnonotus pseudosimplex,0,
 Pycnonotus simplex,1,4个亚种;----------------------------------------------------;2026-10-5 印尼爪哇Alas purwo国家公园(prillwitzi，爪哇);
@@ -8210,7 +8210,7 @@ Zosterops mayottensis,0,
 Zosterops mbuluensis,0,
 Zosterops meeki,0,
 Zosterops melanocephalus,0,
-Zosterops melanurus,0,
+Zosterops melanurus,2,
 Zosterops meratusensis,0,
 Zosterops metcalfii,0,
 Zosterops meyeni,0,
@@ -8262,11 +8262,11 @@ Zosterops xanthochroa,0,
 Timalia pileata,0,Muara Angke NR 1%;
 Dumetia atriceps,0,
 Dumetia hyperythra,0,
-Mixornis bornensis,2,Danum Valley--Borneo Rainforest Lodge 21%;
+Mixornis bornensis,0,Danum Valley--Borneo Rainforest Lodge 21%;
 Mixornis flavicollis,1,单型种(全);----------------------------------------------------;2026-10-5 印尼爪哇Alas purwo国家公园;
-Mixornis gularis,2,版纳植物园27%;
+Mixornis gularis,0,版纳植物园27%;
 Mixornis kelleyi,0,
-Mixornis prillwitzi,0,
+Mixornis prillwitzi,2,
 Mixornis woodi,0,
 Macronus ptilosus,0,
 Macronus striaticeps,0,
@@ -8305,7 +8305,7 @@ Erythrogenys hypoleucos,17,5个亚种;------------------------------------------
 Erythrogenys imberbis,0,
 Erythrogenys mcclellandi,0,
 Erythrogenys swinhoei,1,单型种(全);----------------------------------------------------;2019-4-6 福州森林公园;
-Stachyris grammiceps,0,
+Stachyris grammiceps,2,
 Stachyris herberti,0,
 Stachyris humei,0,
 Stachyris leucotis,0,
@@ -8317,7 +8317,7 @@ Stachyris oglei,0,
 Stachyris poliocephala,0,
 Stachyris roberti,2,
 Stachyris strialata,0,版纳植物园1%;
-Stachyris thoracica,0,
+Stachyris thoracica,2,
 Graminicola bengalensis,0,
 Graminicola striatus,2,
 Turdinus atrigularis,2,Danum Valley--Borneo Rainforest Lodge 12%;
@@ -8392,9 +8392,9 @@ Alcippe morrisonia,0,
 Alcippe nipalensis,2,
 Alcippe peracensis,0,
 Alcippe poioicephala,0,版纳植物园10%;
-Alcippe pyrrhoptera,0,
+Alcippe pyrrhoptera,2,
 Grammatoptila striata,0,
-Laniellus albonotatus,0,
+Laniellus albonotatus,2,
 Laniellus langbianis,0,
 Cutia legalleni,0,
 Cutia nipalensis,2,
@@ -8492,9 +8492,9 @@ Garrulax merulinus,0,
 Garrulax milleti,0,
 Garrulax monileger,1,10个亚种;----------------------------------------------------;2019-4-6 福州森林公园(melli);
 Garrulax palliatus,0,
-Garrulax rufifrons,0,
+Garrulax rufifrons,2,
 Garrulax strepitans,0,
-Garrulax taewanus,0,
+Garrulax taewanus,2,大雪山--恩光靈修營地(4K) 58%;
 Ianthocincla bieti,0,
 Ianthocincla cineracea,1,3个亚种;----------------------------------------------------;2020-11-22 北京动物园(strenua，黑冠);2024-5-2 三明峨眉峰(cinereiceps，灰冠);
 Ianthocincla konkakinhensis,0,
@@ -8542,14 +8542,14 @@ Moho bishopi,0,
 Moho braccatus,0,
 Moho nobilis,0,
 Corthylio calendula,1,3个亚种;----------------------------------------------------;2022-9-17 多伦多Thompson公园(calendula);
-Regulus goodfellowi,0,
+Regulus goodfellowi,2,大雪山--小雪山莊(49/50K)全區 50%;
 Regulus ignicapilla,0,
 Regulus madeirensis,0,
 Regulus regulus,2,
 Regulus satrapa,1,5个亚种;----------------------------------------------------;2022-9-24 多伦多Thompson公园(satrapa);
 Tichodroma muraria,3,2个亚种;----------------------------------------------------;2002-7-30 西藏珠峰保护区(nepalensis);
 Sitta arctica,0,
-Sitta azurea,2,
+Sitta azurea,0,
 Sitta canadensis,1,单型种(全);----------------------------------------------------;2022-6-11 多伦多High park;
 Sitta carolinensis,1,6个亚种;----------------------------------------------------;2022-6-22 多伦多High park(carolinensis);
 Sitta cashmirensis,0,
@@ -8557,7 +8557,7 @@ Sitta castanea,0,
 Sitta cinnamoventris,0,
 Sitta europaea,3,21个亚种;----------------------------------------------------;2019-10-12 哈尔滨植物园(amurensis，白喉栗腹);2020-11-2 西安祥裕森林公园(sinensis，栗喉栗腹);2024-3-2 四川唐家河(sinensis，栗喉栗腹);2026-2-14 内蒙古乌尔旗汉(baicalensis，白腹);
 Sitta formosa,0,
-Sitta frontalis,4,
+Sitta frontalis,0,
 Sitta himalayensis,0,
 Sitta insularis,0,
 Sitta krueperi,0,
@@ -8778,7 +8778,7 @@ Aplonis insularis,0,
 Aplonis magna,0,
 Aplonis mavornata,0,
 Aplonis metallica,0,Malagufuk village 29%;
-Aplonis minor,2,Kisol 20%;forest south of Kisol 16%;
+Aplonis minor,0,Kisol 20%;forest south of Kisol 16%;
 Aplonis mysolensis,0,
 Aplonis mystacea,0,
 Aplonis opaca,1,7个亚种;----------------------------------------------------;2025-1-31 帕劳Long Island公园(orii，帕劳);
@@ -8916,7 +8916,7 @@ Zoothera talaseae,0,
 Zoothera terrestris,0,
 Zoothera turipavae,0,
 Chlamydochaera jefferyi,2,Kinabalu Park--HQ area 15%;Kinabalu Park--Power Station Road 15%;Kinabalu Park--Summit trail 11%;
-Cochoa azurea,0,
+Cochoa azurea,2,
 Cochoa beccarii,0,
 Cochoa purpurea,0,
 Cochoa viridis,0,
@@ -9016,13 +9016,13 @@ Turdus menachensis,0,
 Turdus merula,1,7个亚种;----------------------------------------------------;2019-1 新西兰南岛(merula);2023-7-7 新疆奎屯(intermedius);
 Turdus migratorius,1,7个亚种;----------------------------------------------------;2022-6-9 多伦多Alexandra Park(nigrideus);
 Turdus mindorensis,0,
-Turdus mupinensis,0,来凤山森林公园1%;姜家寨1%;紫溪山 31%;
+Turdus mupinensis,4,来凤山森林公园1%;姜家寨1%;紫溪山 31%;
 Turdus murinus,0,与黑嘴鸫相比，上半部更黑，喉更白;
 Turdus naumanni,1,单型种(全);----------------------------------------------------;2019-10-12 哈尔滨市植物园;2020-12-14 厦门园博园;2024-3-3 四川唐家河;
 Turdus nigrescens,0,3-19 La Paz Waterfall Gardens 3.92%;
 Turdus nigriceps,0,
 Turdus nigrorum,0,
-Turdus niveiceps,0,
+Turdus niveiceps,2,大雪山--收費站(35K) 3%;
 Turdus nudigenis,0,
 Turdus obscurus,1,单型种(全);----------------------------------------------------;2021-2-21 厦门天竺山;
 Turdus obsoletus,0,3-19 La Paz Waterfall Gardens 2.17%;3-24 Curi-Cancha Refugio de Vida Silvestre 8.20%;3-24 Reserva Bosque Nuboso Monteverde 4.47%;
@@ -9044,7 +9044,7 @@ Turdus reevei,0,
 Turdus roehli,0,
 Turdus rubrocanus,1,2个亚种;----------------------------------------------------;2023-7-5 兰州黄河沿岸(gouldii，头深灰);2024-3-2 四川唐家河(gouldii，头深灰);2025-7-29 大理苍山(gouldii，头深灰);
 Turdus ruficeps,0,斐济恩加梅阿岛（Taveuni）72%;
-Turdus ruficollis,2,
+Turdus ruficollis,6,
 Turdus rufitorques,0,
 Turdus rufiventris,0,
 Turdus rufopalliatus,0,
@@ -9063,7 +9063,7 @@ Turdus torquatus,0,
 Turdus turdoides,0,
 Turdus unicolor,0,
 Turdus vanikorensis,0,
-Turdus viscivorus,1,3个亚种;----------------------------------------------------;2023-7-6 乌鲁木齐植物园(bonapartei);
+Turdus viscivorus,5,3个亚种;----------------------------------------------------;2023-7-6 乌鲁木齐植物园(bonapartei);
 Turdus xanthopus,0,
 Turdus xanthorhynchus,0,
 Alethe castanea,0,
@@ -9089,7 +9089,7 @@ Copsychus malabaricus,3,9个亚种;---------------------------------------------
 Copsychus mindanensis,0,
 Copsychus niger,0,
 Copsychus nigricauda,0,
-Copsychus omissus,0,
+Copsychus omissus,2,
 Copsychus pyrropygus,0,
 Copsychus saularis,1,7个亚种;----------------------------------------------------;2017-12 厦门集美大学(saularis);2019-8 新加坡巴西立公园(muscicus);2022-1-18 海南白沙门公园(saularis);2025-7-14 昆明西山(saularis);
 Copsychus sechellarum,0,
@@ -9136,7 +9136,7 @@ Muscicapa segregata,0,
 Muscicapa sethsmithi,0,
 Muscicapa sibirica,1,4个亚种;----------------------------------------------------;2019-9-30 厦门植物园西园(sibirica);2019-10-4 广西北海冠头岭(sibirica);2026-10-7 印尼雅加达Taman Wisata Alam Angke公园;
 Muscicapa sodhii,0,
-Muscicapa striata,1,5个亚种;----------------------------------------------------;2023-7-10 新疆冲乎尔村(sarudnyi);
+Muscicapa striata,1,2个亚种;----------------------------------------------------;2023-7-10 新疆冲乎尔村(sarudnyi);
 Muscicapa tyrrhenica,0,
 Muscicapa williamsoni,0,
 Leucoptilon concretum,0,
@@ -9164,7 +9164,7 @@ Eumyias stresemanni,0,
 Eumyias thalassinus,1,2个亚种;----------------------------------------------------;2020-3-14 厦门天竺山(thalassinus);2025-7-30 大理苍山(thalassinus);
 Anthipes monileger,0,
 Anthipes solitaris,0,
-Cyornis banyumas,0,
+Cyornis banyumas,2,
 Cyornis brunneatus,1,单型种(全);----------------------------------------------------;2025-8-31 厦门虎头山;
 Cyornis caerulatus,0,
 Cyornis camarinensis,0,
@@ -9246,13 +9246,13 @@ Calliope obscura,0,
 Calliope pectardens,2,
 Calliope pectoralis,2,
 Calliope tschebaiewi,0,
-Myiomela diana,0,
+Myiomela diana,2,
 Myiomela leucura,3,3个亚种;----------------------------------------------------;2025-7-16 昆明西山(leucura);2026-6-8 厦门天竺山东门(leucura);
 Myiomela sumatrana,0,
 Enicurus borneensis,2,Kinabalu Park--HQ area 38%;Kinabalu Park--Power Station Road 23%;Kinabalu Park--Summit trail 6%;
 Enicurus frontalis,0,
 Enicurus immaculatus,2,
-Enicurus leschenaulti,0,
+Enicurus leschenaulti,2,
 Enicurus maculatus,1,4个亚种;----------------------------------------------------;2024-5-2 三明峨眉峰(bacatus);2025-7-28 大理苍山(guttatus);
 Enicurus ruficapillus,0,
 Enicurus schistaceus,1,单型种(全);----------------------------------------------------;2018-2 莆田九龙谷森林公园;
@@ -9287,10 +9287,10 @@ Larvivora tanensis,0,
 Brachypteryx cruralis,0,
 Brachypteryx erythrogyna,0,Kinabalu Park--HQ area 38%;Kinabalu Park--Power Station Road 28%;Kinabalu Park--Summit trail 9%;
 Brachypteryx floris,2,Golo Lusang 32%;
-Brachypteryx goodfellowi,0,
+Brachypteryx goodfellowi,2,大雪山--小雪山莊(49/50K)全區 11% 4-8月;
 Brachypteryx hyperythra,0,
-Brachypteryx leucophris,1,5个亚种;----------------------------------------------------;2020-3-27 厦门十里蓝山(carolinae);2026-10-2 印尼爪哇岛伊真火山(leucophris);
-Brachypteryx montana,0,
+Brachypteryx leucophris,5,5个亚种;----------------------------------------------------;2020-3-27 厦门十里蓝山(carolinae);2026-10-2 印尼爪哇岛伊真火山(leucophris);
+Brachypteryx montana,2,
 Brachypteryx poliogyna,0,
 Brachypteryx saturata,0,
 Brachypteryx sinensis,2,
@@ -9637,8 +9637,8 @@ Cinnyris ursulae,0,
 Cinnyris usambaricus,0,
 Cinnyris venustus,0,
 Chloropsis aurifrons,1,6个亚种;----------------------------------------------------;2019-5-7 香港公园尤德观鸟园;;来凤山森林公园1%;
-Chloropsis cochinchinensis,0,
-Chloropsis cyanopogon,2,
+Chloropsis cochinchinensis,2,
+Chloropsis cyanopogon,0,
 Chloropsis flavipennis,0,
 Chloropsis hardwickii,1,4个亚种;----------------------------------------------------;2018-2 莆田延寿溪(melliana);2023-12-8 江西永修云居山(melliana);
 Chloropsis jerdoni,0,
@@ -9836,7 +9836,7 @@ Lonchura leucogastroides,1,单型种(全);--------------------------------------
 Lonchura maja,1,单型种(全);----------------------------------------------------;2019-8-19 新加坡裕廊飞禽公园;2026-10-2 印尼东爪哇省;
 Lonchura malacca,0,
 Lonchura melaena,0,
-Lonchura molucca,2,River Mouth south of Labuan Bajo (39%);
+Lonchura molucca,0,River Mouth south of Labuan Bajo (39%);
 Lonchura montana,0,
 Lonchura monticola,0,
 Lonchura nevermanni,0,
@@ -9994,7 +9994,7 @@ Motacilla alba,1,9个亚种;----------------------------------------------------
 Motacilla bocagii,0,
 Motacilla capensis,0,
 Motacilla cinerea,1,3个亚种;----------------------------------------------------;2018-2 莆田东圳水渠(cinerea);2021-5-14 宁夏银川水洞沟(cinerea);2022-1-18 海南白沙门公园(cinerea);
-Motacilla citreola,1,2个亚种(全);----------------------------------------------------;2020-7-31 西藏珠峰保护区(calcarata);2021-5-16 宁夏石嘴山市沙湖(calcarata);2023-7-7 新疆奎屯(calcarata);2026-1-3 厦门田头村(citreola);
+Motacilla citreola,5,2个亚种(全);----------------------------------------------------;2020-7-31 西藏珠峰保护区(calcarata);2021-5-16 宁夏石嘴山市沙湖(calcarata);2023-7-7 新疆奎屯(calcarata);2026-1-3 厦门田头村(citreola);
 Motacilla clara,0,
 Motacilla flava,1,10个亚种;----------------------------------------------------;2023-7-9 新疆贾登峪(feldegg);
 Motacilla flaviventris,0,
@@ -10031,7 +10031,7 @@ Anthus godlewskii,2,
 Anthus gustavi,1,3个亚种;----------------------------------------------------;2019-4-21 泉州淗江(menzbieri);
 Anthus gutturalis,0,
 Anthus hellmayri,0,
-Anthus hodgsoni,1,2个亚种(全);----------------------------------------------------;2018-1 厦门集美大学(yunnanensis);2020-8-2 西藏吉隆镇扎村山路(hodgsoni);2021-4-24 杭州植物园(yunnanensis);
+Anthus hodgsoni,5,2个亚种(全);----------------------------------------------------;2018-1 厦门集美大学(yunnanensis);2020-8-2 西藏吉隆镇扎村山路(hodgsoni);2021-4-24 杭州植物园(yunnanensis);
 Anthus hoeschi,0,
 Anthus japonicus,1,单型种（全）;----------------------------------------------------;2019-11-30 泉州德化县雷锋镇(japonicus);2020-11-7 厦门田头村(japonicus);
 Anthus leucophrys,0,
@@ -10184,7 +10184,7 @@ Pyrrhula leucogenis,0,
 Pyrrhula murina,0,
 Pyrrhula nipalensis,2,紫溪山 18%;
 Pyrrhula owstoni,0,
-Pyrrhula pyrrhula,1,10个亚种;----------------------------------------------------;2019-10-13 哈尔滨市黑龙江省植物园;
+Pyrrhula pyrrhula,5,10个亚种;----------------------------------------------------;2019-10-13 哈尔滨市黑龙江省植物园;
 Rhodopechys sanguineus,0,
 Bucanetes githagineus,0,
 Bucanetes mongolicus,2,

@@ -1,4 +1,7 @@
+
+ 
 ANSERIFORMES: Anatidae
+
 Lesser Whistling Duck	Dendrocygna javanica	
 Cotton Pygmy Goose	Nettapus coromandelianus	
 Greylag Goose	Anser anser	
@@ -18,21 +21,29 @@ Eastern Spot-billed Duck	Anas zonorhyncha
 Indian Spot-billed Duck	Anas poecilorhyncha	
 Northern Pintail	Anas acuta	
 Green-winged Teal	Anas crecca	
+ 
 GALLIFORMES: Phasianidae
-Hainan Partridge	Arborophila ardens	EndemicVulnerable
+
+Hainan Partridge	Arborophila ardens	Endemic Vulnerable
 Silver Pheasant	Lophura nycthemera	
-Hainan Peacock-Pheasant	Polyplectron katsumatae	EndemicEndangered
+Hainan Peacock-Pheasant	Polyplectron katsumatae	Endemic Endangered
 Red Junglefowl	Gallus gallus	
 Chinese Francolin	Francolinus pintadeanus	
 King Quail	Synoicus chinensis	
 Japanese Quail	Coturnix japonica	Near-threatened
+ 
 PHOENICOPTERIFORMES: Phoenicopteridae
+
 Greater Flamingo	Phoenicopterus roseus	Rare/Accidental
+ 
 PODICIPEDIFORMES: Podicipedidae
+
 Little Grebe	Tachybaptus ruficollis	
 Great Crested Grebe	Podiceps cristatus	
 Black-necked Grebe	Podiceps nigricollis	
+ 
 CUCULIFORMES: Cuculidae
+
 Greater Coucal	Centropus sinensis	
 Lesser Coucal	Centropus bengalensis	
 Green-billed Malkoha	Phaenicophaeus tristis	
@@ -43,12 +54,15 @@ Plaintive Cuckoo	Cacomantis merulinus
 Fork-tailed Drongo-Cuckoo	Surniculus dicruroides	
 Square-tailed Drongo-Cuckoo	Surniculus lugubris	
 Large Hawk-Cuckoo	Hierococcyx sparverioides	
+Northern Hawk-Cuckoo	Hierococcyx hyperythrus	
 Hodgson's Hawk-Cuckoo	Hierococcyx nisicolor	
 Lesser Cuckoo	Cuculus poliocephalus	
 Indian Cuckoo	Cuculus micropterus	
 Himalayan Cuckoo	Cuculus saturatus	
 Common Cuckoo	Cuculus canorus	
+ 
 COLUMBIFORMES: Columbidae
+
 Barred Cuckoo-Dove	Macropygia unchall	
 Spotted Dove	Spilopelia chinensis	
 Red Collared Dove	Streptopelia tranquebarica	
@@ -56,14 +70,18 @@ Oriental Turtle Dove	Streptopelia orientalis
 Pale-capped Pigeon	Columba punicea	Vulnerable
 Rock Dove	Columba livia	
 Common Emerald Dove	Chalcophaps indica	
-Orange-breasted Green Pigeon	Treron bicinctus	
 Thick-billed Green Pigeon	Treron curvirostra	
 White-bellied Green Pigeon	Treron sieboldii	
-Green Imperial Pigeon	Ducula aenea	Near-threatened
+Orange-breasted Green Pigeon	Treron bicinctus	
 Mountain Imperial Pigeon	Ducula badia	
+Green Imperial Pigeon	Ducula aenea	Near-threatened
+ 
 GRUIFORMES: Gruidae
+
 Common Crane	Grus grus	
+ 
 GRUIFORMES: Rallidae
+
 Brown-cheeked Rail	Rallus indicus	
 Slaty-breasted Rail	Lewinia striata	
 Common Moorhen	Gallinula chloropus	
@@ -73,18 +91,26 @@ White-browed Crake	Poliolimnas cinereus	Rare/Accidental
 Watercock	Gallicrex cinerea	
 White-breasted Waterhen	Amaurornis phoenicurus	
 Slaty-legged Crake	Rallina eurizonoides	
-Ruddy-breasted Crake	Zapornia fusca	
 Brown Crake	Zapornia akool	
+Ruddy-breasted Crake	Zapornia fusca	
 Baillon's Crake	Zapornia pusilla	
+ 
 CHARADRIIFORMES: Burhinidae
-Beach Stone-curlew	Esacus magnirostris	Rare/AccidentalNear-threatened
+
+Beach Stone-curlew	Esacus magnirostris	Rare/Accidental Near-threatened
 Great Stone-curlew	Esacus recurvirostris	Near-threatened
+ 
 CHARADRIIFORMES: Recurvirostridae
+
 Pied Avocet	Recurvirostra avosetta	
 Black-winged Stilt	Himantopus himantopus	
+ 
 CHARADRIIFORMES: Haematopodidae
+
 Eurasian Oystercatcher	Haematopus ostralegus	Near-threatened
+ 
 CHARADRIIFORMES: Charadriidae
+
 Grey Plover	Pluvialis squatarola	Vulnerable
 Pacific Golden Plover	Pluvialis fulva	
 Long-billed Plover	Thinornis placidus	
@@ -98,11 +124,17 @@ Siberian Sand Plover	Anarhynchus mongolus	Endangered
 Greater Sand Plover	Anarhynchus leschenaultii	
 White-faced Plover	Anarhynchus dealbatus	
 Kentish Plover	Anarhynchus alexandrinus	
+ 
 CHARADRIIFORMES: Rostratulidae
+
 Greater Painted-snipe	Rostratula benghalensis	
+ 
 CHARADRIIFORMES: Jacanidae
+
 Pheasant-tailed Jacana	Hydrophasianus chirurgus	
+ 
 CHARADRIIFORMES: Scolopacidae
+
 Little Curlew	Numenius minutus	
 Eurasian Whimbrel	Numenius phaeopus	
 Far Eastern Curlew	Numenius madagascariensis	Endangered
@@ -110,7 +142,7 @@ Eurasian Curlew	Numenius arquata	Near-threatened
 Bar-tailed Godwit	Limosa lapponica	Near-threatened
 Black-tailed Godwit	Limosa limosa	Near-threatened
 Asian Dowitcher	Limnodromus semipalmatus	Near-threatened
-Long-billed Dowitcher	Limnodromus scolopaceus	Rare/AccidentalNear-threatened
+Long-billed Dowitcher	Limnodromus scolopaceus	Rare/Accidental Near-threatened
 Eurasian Woodcock	Scolopax rusticola	
 Swinhoe's Snipe	Gallinago megala	
 Pin-tailed Snipe	Gallinago stenura	
@@ -123,9 +155,9 @@ Grey-tailed Tattler	Tringa brevipes
 Marsh Sandpiper	Tringa stagnatilis	
 Wood Sandpiper	Tringa glareola	
 Common Redshank	Tringa totanus	
-Nordmann's Greenshank	Tringa guttifer	Endangered
 Spotted Redshank	Tringa erythropus	
 Common Greenshank	Tringa nebularia	
+Nordmann's Greenshank	Tringa guttifer	Endangered
 Ruddy Turnstone	Arenaria interpres	Near-threatened
 Red Knot	Calidris canutus	Near-threatened
 Great Knot	Calidris tenuirostris	Endangered
@@ -140,15 +172,23 @@ Long-toed Stint	Calidris subminuta
 Sanderling	Calidris alba	
 Dunlin	Calidris alpina	Near-threatened
 Little Stint	Calidris minuta	
+ 
 CHARADRIIFORMES: Turnicidae
+
 Barred Buttonquail	Turnix suscitator	
 Common Buttonquail	Turnix sylvaticus	
+ 
 CHARADRIIFORMES: Glareolidae
+
 Oriental Pratincole	Glareola maldivarum	
+ 
 CHARADRIIFORMES: Stercorariidae
-Long-tailed Jaeger	Stercorarius longicaudus	
+
+Long-tailed Jaeger	Stercorarius longicaudus	Rare/Accidental
 Pomarine Jaeger	Stercorarius pomarinus	Rare/Accidental
+ 
 CHARADRIIFORMES: Laridae
+
 Little White Tern	Gygis microrhyncha	
 Brown Noddy	Anous stolidus	
 Sooty Tern	Onychoprion fuscatus	
@@ -169,43 +209,63 @@ Black-tailed Gull	Larus crassirostris
 Common Gull	Larus canus	
 Vega Gull	Larus vegae	
 Lesser Black-backed Gull	Larus fuscus	
+ 
 PHAETHONTIFORMES: Phaethontidae
+
 Red-billed Tropicbird	Phaethon aethereus	
+ 
 PROCELLARIIFORMES: Hydrobatidae
+
 Swinhoe's Storm Petrel	Hydrobates monorhis	Near-threatened
+ 
 PROCELLARIIFORMES: Procellariidae
+
 Bulwer's Petrel	Bulweria bulwerii	
 Streaked Shearwater	Calonectris leucomelas	Near-threatened
 Wedge-tailed Shearwater	Ardenna pacifica	
+ 
 CICONIIFORMES: Ciconiidae
+
 Lesser Adjutant	Leptoptilos javanicus	Near-threatened
 Painted Stork	Mycteria leucocephala	
 Black Stork	Ciconia nigra	
+ 
 SULIFORMES: Fregatidae
+
 Lesser Frigatebird	Fregata ariel	Rare/Accidental
 Great Frigatebird	Fregata minor	
+ 
 SULIFORMES: Sulidae
+
 Red-footed Booby	Sula sula	
 Brown Booby	Sula leucogaster	
 Masked Booby	Sula dactylatra	
+ 
 SULIFORMES: Phalacrocoracidae
+
 Great Cormorant	Phalacrocorax carbo	
+ 
 PELECANIFORMES: Threskiornithidae
+
 Glossy Ibis	Plegadis falcinellus	
 Eurasian Spoonbill	Platalea leucorodia	
-Black-faced Spoonbill	Platalea minor	Endangered
+Black-faced Spoonbill	Platalea minor	Vulnerable
 Black-headed Ibis	Threskiornis melanocephalus	
+ 
 PELECANIFORMES: Pelecanidae
+
 Spot-billed Pelican	Pelecanus philippensis	Near-threatened
+ 
 PELECANIFORMES: Ardeidae
+
 Eurasian Bittern	Botaurus stellaris	
 Black Bittern	Botaurus flavicollis	
 Cinnamon Bittern	Botaurus cinnamomeus	
-Von Schrenck's Bittern	Botaurus eurhythmus	
+Von Schrenck's Bittern	Botaurus eurhythmus	Near-threatened
 Yellow Bittern	Botaurus sinensis	
 Malayan Night Heron	Gorsachius melanolophus	
 Japanese Night Heron	Gorsachius goisagi	Vulnerable
-White-eared Night Heron	Oroanassa magnifica	Endangered
+White-eared Night Heron	Oroanassa magnifica	Near-threatened
 Chinese Egret	Egretta eulophotes	Vulnerable
 Pacific Reef Heron	Egretta sacra	
 Little Egret	Egretta garzetta	
@@ -217,23 +277,31 @@ Medium Egret	Ardea intermedia
 Eastern Cattle Egret	Ardea coromanda	
 Purple Heron	Ardea purpurea	
 Grey Heron	Ardea cinerea	
+ 
 CAPRIMULGIFORMES: Caprimulgidae
+
 Grey Nightjar	Caprimulgus jotaka	
 Large-tailed Nightjar	Caprimulgus macrurus	
 Savanna Nightjar	Caprimulgus affinis	
+ 
 APODIFORMES: Apodidae
-White-throated Needletail	Hirundapus caudacutus	
+
 Silver-backed Needletail	Hirundapus cochinchinensis	
+White-throated Needletail	Hirundapus caudacutus	
 Asian Palm Swift	Cypsiurus balasiensis	
 Fork-tailed Swift	Apus pacificus	
-House Swift	Apus nipalensis	
+Little Swift	Apus affinis	
 Himalayan Swiftlet	Aerodramus brevirostris	
 Edible-nest Swiftlet	Aerodramus fuciphagus	
+ 
 STRIGIFORMES: Tytonidae
+
 Oriental Bay Owl	Phodilus badius	
-Eastern Grass Owl	Tyto longimembris	
 Eastern Barn Owl	Tyto javanica	
+Eastern Grass Owl	Tyto longimembris	
+ 
 STRIGIFORMES: Strigidae
+
 Brown Boobook	Ninox scutulata	
 Northern Boobook	Ninox japonica	
 Collared Owlet	Taenioptynx brodiei	
@@ -245,11 +313,15 @@ Short-eared Owl	Asio flammeus
 Long-eared Owl	Asio otus	
 Eurasian Eagle-Owl	Bubo bubo	
 Brown Fish Owl	Ketupa zeylonensis	
+Spot-bellied Eagle-Owl	Ketupa nipalensis	
 Brown Wood Owl	Strix leptogrammica	
-Tawny Owl	Strix aluco	
+ 
 ACCIPITRIFORMES: Pandionidae
+
 Osprey	Pandion haliaetus	
+ 
 ACCIPITRIFORMES: Accipitridae
+
 Black-winged Kite	Elanus caeruleus	
 Jerdon's Baza	Aviceda jerdoni	
 Black Baza	Aviceda leuphotes	
@@ -281,17 +353,27 @@ Lesser Fish Eagle	Icthyophaga humilis	Near-threatened
 Grey-faced Buzzard	Butastur indicus	
 Common Buzzard	Buteo buteo	
 Eastern Buzzard	Buteo japonicus	
+ 
 TROGONIFORMES: Trogonidae
+
 Red-headed Trogon	Harpactes erythrocephalus	
+ 
 BUCEROTIFORMES: Upupidae
+
 Common Hoopoe	Upupa epops	
+ 
 CORACIIFORMES: Coraciidae
+
 Oriental Dollarbird	Eurystomus orientalis	
+ 
 CORACIIFORMES: Meropidae
+
 Blue-bearded Bee-eater	Nyctyornis athertoni	
 Blue-throated Bee-eater	Merops viridis	
 Blue-tailed Bee-eater	Merops philippinus	
+ 
 CORACIIFORMES: Alcedinidae
+
 Blyth's Kingfisher	Alcedo hercules	Near-threatened
 Common Kingfisher	Alcedo atthis	
 Black-backed Dwarf Kingfisher	Ceyx erithaca	Near-threatened
@@ -300,9 +382,13 @@ Pied Kingfisher	Ceryle rudis
 Ruddy Kingfisher	Halcyon coromanda	
 Black-capped Kingfisher	Halcyon pileata	Vulnerable
 White-throated Kingfisher	Halcyon smyrnensis	
+ 
 PICIFORMES: Megalaimidae
+
 Chinese Barbet	Psilopogon faber	
+ 
 PICIFORMES: Picidae
+
 Eurasian Wryneck	Jynx torquilla	
 Speckled Piculet	Picumnus innominatus	
 Rufous Woodpecker	Micropternus brachyurus	
@@ -312,66 +398,93 @@ Greater Yellownape	Chrysophlegma flavinucha
 Bay Woodpecker	Blythipicus pyrrhotis	
 Grey-capped Pygmy Woodpecker	Yungipicus canicapillus	
 Great Spotted Woodpecker	Dendrocopos major	
+ 
 FALCONIFORMES: Falconidae
+
 Common Kestrel	Falco tinnunculus	
 Amur Falcon	Falco amurensis	
 Oriental Hobby	Falco severus	
 Eurasian Hobby	Falco subbuteo	
 Peregrine Falcon	Falco peregrinus	
+ 
 PSITTACIFORMES: Psittaculidae
+
 Red-breasted Parakeet	Psittacula alexandri	Near-threatened
+ 
 PASSERIFORMES: Eurylaimidae
+
 Long-tailed Broadbill	Psarisomus dalhousiae	
 Silver-breasted Broadbill	Serilophus lunatus	
+ 
 PASSERIFORMES: Pittidae
+
 Blue-rumped Pitta	Hydrornis soror	
+Blue-winged Pitta	Pitta moluccensis	
 Fairy Pitta	Pitta nympha	Vulnerable
+ 
 PASSERIFORMES: Campephagidae
+
 Grey-chinned Minivet	Pericrocotus solaris	
 Short-billed Minivet	Pericrocotus brevirostris	
 Scarlet Minivet	Pericrocotus flammeus	
-Ashy Minivet	Pericrocotus divaricatus	
 Swinhoe's Minivet	Pericrocotus cantonensis	Breeding endemic
+Ashy Minivet	Pericrocotus divaricatus	
 Oriental Cuckooshrike	Coracina javensis	
-Malayan Cuckooshrike	Coracina larutensis	
 Black-winged Cuckooshrike	Lalage melaschistos	
+ 
 PASSERIFORMES: Artamidae
+
 Ashy Woodswallow	Artamus fuscus	
+ 
 PASSERIFORMES: Vangidae
+
 Large Woodshrike	Tephrodornis virgatus	
+ 
 PASSERIFORMES: Vireonidae
+
 White-browed Shrike-babbler	Pteruthius aeralatus	
 Clicking Shrike-babbler	Pteruthius intermedius	
 White-bellied Erpornis	Erpornis zantholeuca	
+ 
 PASSERIFORMES: Oriolidae
+
 Maroon Oriole	Oriolus traillii	
 Black-naped Oriole	Oriolus chinensis	
+ 
 PASSERIFORMES: Rhipiduridae
+
 White-throated Fantail	Rhipidura albicollis	
+ 
 PASSERIFORMES: Dicruridae
+
 Bronzed Drongo	Dicrurus aeneus	
 Crow-billed Drongo	Dicrurus annectens	
 Greater Racket-tailed Drongo	Dicrurus paradiseus	
 Hair-crested Drongo	Dicrurus hottentottus	
-Short-tailed Drongo	Dicrurus striatus	
 Ashy Drongo	Dicrurus leucophaeus	
 Black Drongo	Dicrurus macrocercus	
+ 
 PASSERIFORMES: Monarchidae
+
 Black-naped Monarch	Hypothymis azurea	
 Amur Paradise Flycatcher	Terpsiphone incei	
 Black Paradise Flycatcher	Terpsiphone atrocaudata	
+ 
 PASSERIFORMES: Laniidae
+
 Tiger Shrike	Lanius tigrinus	
 Burmese Shrike	Lanius collurioides	
 Long-tailed Shrike	Lanius schach	
 Brown Shrike	Lanius cristatus	
 Bull-headed Shrike	Lanius bucephalus	
+ 
 PASSERIFORMES: Corvidae
+
 Ratchet-tailed Treepie	Temnurus temnurus	
 Grey Treepie	Dendrocitta formosae	
 Indochinese Green Magpie	Cissa hypoleuca	
+White-winged Magpie	Urocissa whiteheadi	Near-threatened
 Red-billed Blue Magpie	Urocissa erythroryncha	
-White-winged Magpie	Urocissa whiteheadi	
 Azure-winged Magpie	Cyanopica cyanus	
 Eurasian Jay	Garrulus glandarius	
 Oriental Magpie	Pica serica	
@@ -380,58 +493,85 @@ Rook	Corvus frugilegus
 Collared Crow	Corvus torquatus	Vulnerable
 Carrion Crow	Corvus corone	
 Large-billed Crow	Corvus macrorhynchos	
+ 
 PASSERIFORMES: Stenostiridae
+
 Grey-headed Canary-flycatcher	Culicicapa ceylonensis	
+ 
 PASSERIFORMES: Remizidae
+
 Chinese Penduline Tit	Remiz consobrinus	Breeding endemic
+ 
 PASSERIFORMES: Paridae
+
 Sultan Tit	Melanochlora sultanea	
 Cinereous Tit	Parus cinereus	
 Yellow-cheeked Tit	Machlolophus spilonotus	
+ 
 PASSERIFORMES: Alaudidae
+
 Singing Bush Lark	Mirafra javanica	
 Oriental Skylark	Alauda gulgula	
 Eurasian Skylark	Alauda arvensis	
+ 
 PASSERIFORMES: Cisticolidae
+
 Common Tailorbird	Orthotomus sutorius	
 Yellow-bellied Prinia	Prinia flaviventris	
 Plain Prinia	Prinia inornata	
-Zitting Cisticola	Cisticola juncidis	
 Golden-headed Cisticola	Cisticola exilis	
+Zitting Cisticola	Cisticola juncidis	
+ 
 PASSERIFORMES: Acrocephalidae
+
+Thick-billed Warbler	Arundinax aedon	
 Black-browed Reed Warbler	Acrocephalus bistrigiceps	
 Oriental Reed Warbler	Acrocephalus orientalis	
+ 
 PASSERIFORMES: Locustellidae
+
 Gray's Grasshopper Warbler	Helopsaltes fasciolatus	
-Styan's Grasshopper Warbler	Helopsaltes pleskei	Vulnerable
+Styan's Grasshopper Warbler	Helopsaltes pleskei	
 Pallas's Grasshopper Warbler	Helopsaltes certhiola	
 Lanceolated Warbler	Locustella lanceolata	
 Chinese Bush Warbler	Locustella tacsanowskia	
+Baikal Bush Warbler	Locustella davidi	
 Striated Grassbird	Megalurus palustris	
+ 
 PASSERIFORMES: Pnoepygidae
+
 Pygmy Cupwing	Pnoepyga pusilla	
+ 
 PASSERIFORMES: Hirundinidae
+
 Sand Martin	Riparia riparia	
 Pale Martin	Riparia diluta	
 Barn Swallow	Hirundo rustica	
 Asian House Martin	Delichon dasypus	
 Eastern Red-rumped Swallow	Cecropis daurica	
+ 
 PASSERIFORMES: Aegithalidae
+
 Black-throated Bushtit	Aegithalos concinnus	
+ 
 PASSERIFORMES: Cettiidae
+
 Pale-footed Bush Warbler	Hemitesia pallidipes	
 Asian Stubtail	Urosphena squameiceps	
 Rufous-faced Warbler	Abroscopus albogularis	
 Mountain Tailorbird	Phyllergates cucullatus	
-Manchurian Bush Warbler	Horornis canturians	
 Brown-flanked Bush Warbler	Horornis fortipes	
+Manchurian Bush Warbler	Horornis canturians	
+ 
 PASSERIFORMES: Phylloscopidae
+
 Yellow-browed Warbler	Phylloscopus inornatus	
 Pallas's Leaf Warbler	Phylloscopus proregulus	
 Radde's Warbler	Phylloscopus schwarzi	
 Dusky Warbler	Phylloscopus fuscatus	
 Eastern Crowned Warbler	Phylloscopus coronatus	
 Alström's Warbler	Phylloscopus soror	Breeding endemic
+Bianchi's Warbler	Phylloscopus valentini	
 Two-barred Warbler	Phylloscopus plumbeitarsus	
 Greenish Warbler	Phylloscopus trochiloides	
 Large-billed Leaf Warbler	Phylloscopus magnirostris	
@@ -440,10 +580,13 @@ Sakhalin Leaf Warbler	Phylloscopus borealoides	Rare/Accidental
 Arctic Warbler	Phylloscopus borealis	
 Kamchatka Leaf Warbler	Phylloscopus examinandus	
 Chestnut-crowned Warbler	Phylloscopus castaniceps	
+Sulphur-breasted Warbler	Phylloscopus ricketti	Endemic (country/region)
 Hartert's Leaf Warbler	Phylloscopus goodsoni	
-Hainan Leaf Warbler	Phylloscopus hainanus	EndemicVulnerable
+Hainan Leaf Warbler	Phylloscopus hainanus	Endemic Vulnerable
 Kloss's Leaf Warbler	Phylloscopus ogilviegranti	
+ 
 PASSERIFORMES: Pycnonotidae
+
 Light-vented Bulbul	Pycnonotus sinensis	
 Red-whiskered Bulbul	Pycnonotus jocosus	
 Sooty-headed Bulbul	Pycnonotus aurigaster	
@@ -451,25 +594,35 @@ Puff-throated Bulbul	Alophoixus pallidus
 Chestnut Bulbul	Hemixos castanonotus	
 Mountain Bulbul	Ixos mcclellandii	
 Black Bulbul	Hypsipetes leucocephalus	
+ 
 PASSERIFORMES: Paradoxornithidae
+
 Grey-headed Parrotbill	Paradoxornis gularis	
 Vinous-throated Parrotbill	Suthora webbiana	
+ 
 PASSERIFORMES: Zosteropidae
+
 Indochinese Yuhina	Staphida torqueola	
 Black-chinned Yuhina	Yuhina nigrimenta	
-Chestnut-flanked White-eye	Zosterops erythropleurus	
 Swinhoe's White-eye	Zosterops simplex	
 Warbling White-eye	Zosterops japonicus	
+Chestnut-flanked White-eye	Zosterops erythropleurus	
+ 
 PASSERIFORMES: Timaliidae
+
 Rufous-capped Babbler	Cyanoderma ruficeps	
 Streak-breasted Scimitar Babbler	Pomatorhinus ruficollis	
 Large Scimitar Babbler	Erythrogenys hypoleucos	
 Spot-necked Babbler	Stachyris strialata	
+ 
 PASSERIFORMES: Pellorneidae
+
 Chinese Grassbird	Graminicola striatus	Near-threatened
 Dusky Fulvetta	Schoeniparus brunneus	
 Eyebrowed Wren-Babbler	Napothera epilepidota	
+ 
 PASSERIFORMES: Leiothrichidae
+
 David's Fulvetta	Alcippe davidi	
 Huet's Fulvetta	Alcippe hueti	
 Blue-winged Minla	Actinodura cyanouroptera	
@@ -479,15 +632,21 @@ Chinese Hwamei	Garrulax canorus
 Lesser Necklaced Laughingthrush	Garrulax monileger	
 Rufous-cheeked Laughingthrush	Garrulax castanotis	
 Black-throated Laughingthrush	Pterorhinus chinensis	
-White-browed Laughingthrush	Pterorhinus sannio	
 Masked Laughingthrush	Pterorhinus perspicillatus	
+White-browed Laughingthrush	Pterorhinus sannio	
 Greater Necklaced Laughingthrush	Pterorhinus pectoralis	
 Chinese Babax	Pterorhinus lanceolatus	
+ 
 PASSERIFORMES: Sittidae
+
 Yellow-billed Nuthatch	Sitta solangiae	Near-threatened
+ 
 PASSERIFORMES: Troglodytidae
-Eurasian Wren	Troglodytes troglodytes	
+
+Eurasian Wren	Nannus troglodytes	
+ 
 PASSERIFORMES: Sturnidae
+
 Common Hill Myna	Gracula religiosa	
 Common Starling	Sturnus vulgaris	
 Daurian Starling	Agropsar sturninus	
@@ -498,9 +657,13 @@ White-cheeked Starling	Spodiopsar cineraceus
 Common Myna	Acridotheres tristis	
 Great Myna	Acridotheres grandis	
 Crested Myna	Acridotheres cristatellus	
+ 
 PASSERIFORMES: Cinclidae
+
 Brown Dipper	Cinclus pallasii	
+ 
 PASSERIFORMES: Turdidae
+
 White's Thrush	Zoothera aurea	
 Siberian Thrush	Geokichla sibirica	
 Orange-headed Thrush	Geokichla citrina	
@@ -512,7 +675,9 @@ Grey-backed Thrush	Turdus hortulorum
 Brown-headed Thrush	Turdus chrysolaus	
 Eyebrowed Thrush	Turdus obscurus	
 Pale Thrush	Turdus pallidus	
+ 
 PASSERIFORMES: Muscicapidae
+
 Oriental Magpie-Robin	Copsychus saularis	
 White-rumped Shama	Copsychus malabaricus	
 Grey-streaked Flycatcher	Muscicapa griseisticta	
@@ -522,18 +687,18 @@ Asian Brown Flycatcher	Muscicapa dauurica
 Fujian Niltava	Niltava davidi	
 Blue-and-white Flycatcher	Cyanoptila cyanomelana	
 Verditer Flycatcher	Eumyias thalassinus	
-Hainan Blue Flycatcher	Cyornis hainanus	
 Pale Blue Flycatcher	Cyornis unicolor	
-Chinese Blue Flycatcher	Cyornis glaucicomans	
-Hill Blue Flycatcher	Cyornis whitei	
 Brown-chested Jungle Flycatcher	Cyornis brunneatus	Vulnerable
+Chinese Blue Flycatcher	Cyornis glaucicomans	
+Hainan Blue Flycatcher	Cyornis hainanus	
+Hill Blue Flycatcher	Cyornis whitei	
 Bluethroat	Luscinia svecica	
 Siberian Rubythroat	Calliope calliope	
 White-tailed Robin	Myiomela leucura	
 Little Forktail	Enicurus scouleri	
-White-crowned Forktail	Enicurus leschenaulti	
 Slaty-backed Forktail	Enicurus schistaceus	
-Blue Whistling Thrush	Myophonus caeruleus	
+Northern Forktail	Enicurus sinensis	
+Chinese Whistling Thrush	Myophonus caeruleus	
 Siberian Blue Robin	Larvivora cyane	
 Japanese Robin	Larvivora akahige	
 Rufous-tailed Robin	Larvivora sibilans	
@@ -542,6 +707,7 @@ Yellow-rumped Flycatcher	Ficedula zanthopygia
 Green-backed Flycatcher	Ficedula elisae	
 Narcissus Flycatcher	Ficedula narcissina	
 Mugimaki Flycatcher	Ficedula mugimaki	
+Slaty-backed Flycatcher	Ficedula erithacus	
 Snowy-browed Flycatcher	Ficedula hyperythra	
 Red-breasted Flycatcher	Ficedula parva	Rare/Accidental
 Taiga Flycatcher	Ficedula albicilla	
@@ -554,24 +720,36 @@ White-throated Rock Thrush	Monticola gularis
 Blue Rock Thrush	Monticola solitarius	
 Grey Bush Chat	Saxicola ferreus	
 Siberian Stonechat	Saxicola maurus	
+ 
 PASSERIFORMES: Dicaeidae
+
 Plain Flowerpecker	Dicaeum minullum	
-Fire-breasted Flowerpecker	Dicaeum ignipectus	
 Scarlet-backed Flowerpecker	Dicaeum cruentatum	
+Fire-breasted Flowerpecker	Dicaeum ignipectus	
+ 
 PASSERIFORMES: Nectariniidae
+
 Mrs. Gould's Sunbird	Aethopyga gouldiae	
 Fork-tailed Sunbird	Aethopyga christinae	
 Ornate Sunbird	Cinnyris ornatus	
+ 
 PASSERIFORMES: Chloropseidae
+
 Orange-bellied Leafbird	Chloropsis hardwickii	
+ 
 PASSERIFORMES: Estrildidae
+
 Scaly-breasted Munia	Lonchura punctulata	
 White-rumped Munia	Lonchura striata	
 Chestnut Munia	Lonchura atricapilla	
 Red Avadavat	Amandava amandava	
+ 
 PASSERIFORMES: Passeridae
+
 Eurasian Tree Sparrow	Passer montanus	
+ 
 PASSERIFORMES: Motacillidae
+
 Forest Wagtail	Dendronanthus indicus	
 Grey Wagtail	Motacilla cinerea	
 Western Yellow Wagtail	Motacilla flava	
@@ -583,17 +761,21 @@ Richard's Pipit	Anthus richardi
 Olive-backed Pipit	Anthus hodgsoni	
 Red-throated Pipit	Anthus cervinus	
 Siberian Pipit	Anthus japonicus	
+ 
 PASSERIFORMES: Fringillidae
+
 Chinese Grosbeak	Eophona migratoria	
 Common Rosefinch	Carpodacus erythrinus	
 Oriental Greenfinch	Chloris sinica	
+ 
 PASSERIFORMES: Emberizidae
-Yellow-browed Bunting	Emberiza chrysophrys	
-Tristram's Bunting	Emberiza tristrami	
-Chestnut Bunting	Emberiza rutila	
-Yellow-breasted Bunting	Emberiza aureola	Critically endangered
-Little Bunting	Emberiza pusilla	
-Black-faced Bunting	Emberiza spodocephala	
-Black-headed Bunting	Emberiza melanocephala	Rare/Accidental
+
+Yellow-browed Bunting	Schoeniclus chrysophrys	
+Tristram's Bunting	Schoeniclus tristrami	
+Chestnut Bunting	Schoeniclus rutilus	
+Yellow-breasted Bunting	Schoeniclus aureolus	Critically endangered
+Little Bunting	Schoeniclus pusillus	
+Black-faced Bunting	Schoeniclus spodocephalus	
+Black-headed Bunting	Melophus melanocephalus	Rare/Accidental
 Chestnut-eared Bunting	Emberiza fucata	
 Meadow Bunting	Emberiza cioides	

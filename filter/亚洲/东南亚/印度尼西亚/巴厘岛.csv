@@ -1,15 +1,17 @@
+
  
 ANSERIFORMES: Anatidae
 
-Wandering Whistling Duck	Dendrocygna arcuata	
 Lesser Whistling Duck	Dendrocygna javanica	
-Raja Shelduck	Radjah radjah	Rare/Accidental
+Wandering Whistling Duck	Dendrocygna arcuata	
 Cotton Pygmy Goose	Nettapus coromandelianus	
+Radjah Shelduck	Radjah radjah	Rare/Accidental
+Hardhead	Aythya australis	Rare/Accidental
 Garganey	Spatula querquedula	
 Pacific Black Duck	Anas superciliosa	Rare/Accidental
+Mallard	Anas platyrhynchos	Rare/Accidental
 Sunda Teal	Anas gibberifrons	
 Grey Teal	Anas gracilis	
-Hardhead	Aythya australis	Rare/Accidental
  
 GALLIFORMES: Megapodiidae
 
@@ -17,123 +19,105 @@ Orange-footed Scrubfowl	Megapodius reinwardt
  
 GALLIFORMES: Phasianidae
 
-King Quail	Excalfactoria chinensis	
 Green Junglefowl	Gallus varius	Endemic (country/region)
-Red Junglefowl	Gallus gallus	
+Red Junglefowl	Gallus gallus	Introduced species
+King Quail	Synoicus chinensis	
  
-CAPRIMULGIFORMES: Caprimulgidae
+PODICIPEDIFORMES: Podicipedidae
 
-Large-tailed Nightjar	Caprimulgus macrurus	
-Savanna Nightjar	Caprimulgus affinis	
- 
-APODIFORMES: Hemiprocnidae
-
-Grey-rumped Treeswift	Hemiprocne longipennis	
- 
-APODIFORMES: Apodidae
-
-Cave Swiftlet	Collocalia linchi	
-Mossy-nest Swiftlet	Aerodramus salangana	
-Edible-nest Swiftlet	Aerodramus fuciphagus	
-White-throated Needletail	Hirundapus caudacutus	
-Silver-backed Needletail	Hirundapus cochinchinensis	
-Brown-backed Needletail	Hirundapus giganteus	
-Asian Palm Swift	Cypsiurus balasiensis	
-Pacific Swift	Apus pacificus	
-House Swift	Apus nipalensis	
+Australasian Grebe	Tachybaptus novaehollandiae	Rare/Accidental
+Little Grebe	Tachybaptus ruficollis	
  
 CUCULIFORMES: Cuculidae
 
+Sunda Coucal	Centropus nigrorufus	Endemic (country/region) Vulnerable
 Greater Coucal	Centropus sinensis	
 Lesser Coucal	Centropus bengalensis	
 Chestnut-breasted Malkoha	Phaenicophaeus curvirostris	
 Asian Koel	Eudynamys scolopaceus	
-Horsfield's Bronze Cuckoo	Chrysococcyx basalis	
+Horsfield's Bronze Cuckoo	Chalcites basalis	
+Shining Bronze Cuckoo	Chalcites lucidus	
+Little Bronze Cuckoo	Chalcites minutillus	
 Banded Bay Cuckoo	Cacomantis sonneratii	
 Plaintive Cuckoo	Cacomantis merulinus	
-Rusty-breasted Cuckoo	Cacomantis sepulcralis	
+Sunda Brush Cuckoo	Cacomantis sepulcralis	
 Square-tailed Drongo-Cuckoo	Surniculus lugubris	
 Large Hawk-Cuckoo	Hierococcyx sparverioides	
-Rufous Hawk-Cuckoo	Hierococcyx hyperythrus	
-Malaysian Hawk-Cuckoo	Hierococcyx fugax	
+Northern Hawk-Cuckoo	Hierococcyx hyperythrus	
+Malayan Hawk-Cuckoo	Hierococcyx fugax	
 Hodgson's Hawk-Cuckoo	Hierococcyx nisicolor	
+Sunda Cuckoo	Cuculus lepidus	
 Himalayan Cuckoo	Cuculus saturatus	Rare/Accidental
 Oriental Cuckoo	Cuculus optatus	
-Sunda Cuckoo	Cuculus lepidus	
  
 COLUMBIFORMES: Columbidae
 
-Rock Dove	Columba livia	Introduced species
-Island Collared Dove	Streptopelia bitorquata	
-Red Collared Dove	Streptopelia tranquebarica	
-Spotted Dove	Spilopelia chinensis	
 Barred Cuckoo-Dove	Macropygia unchall	
 Ruddy Cuckoo-Dove	Macropygia emiliana	
+Enggano Cuckoo-Dove	Macropygia cinnamomea	Near-threatened
 Little Cuckoo-Dove	Macropygia ruficeps	
-Common Emerald Dove	Chalcophaps indica	
+Spotted Dove	Spilopelia chinensis	
+Sunda Collared Dove	Streptopelia bitorquata	
+Red Collared Dove	Streptopelia tranquebarica	
+Rock Dove	Columba livia	Introduced species
 Pacific Emerald Dove	Chalcophaps longirostris	
-Zebra Dove	Geopelia striata	
-Barred Dove	Geopelia maugeus	Endemic (country/region)
-Pink-necked Green Pigeon	Treron vernans	
-Orange-breasted Green Pigeon	Treron bicinctus	
+Common Emerald Dove	Chalcophaps indica	
 Grey-cheeked Green Pigeon	Treron griseicauda	Endemic (country/region)
 Wedge-tailed Green Pigeon	Treron sphenurus	Rare/Accidental
-Banded Fruit Dove	Ptilinopus cinctus	Endemic (country/region)
-Pink-headed Fruit Dove	Ptilinopus porphyreus	Endemic (country/region)
-Black-naped Fruit Dove	Ptilinopus melanospilus	
-Green Imperial Pigeon	Ducula aenea	
+Pink-necked Green Pigeon	Treron vernans	
+Orange-breasted Green Pigeon	Treron bicinctus	
+Zebra Dove	Geopelia striata	Introduced species
+Barred Dove	Geopelia maugeus	
 Dark-backed Imperial Pigeon	Ducula lacernulata	Endemic (country/region)
 Pied Imperial Pigeon	Ducula bicolor	
+Green Imperial Pigeon	Ducula aenea	Near-threatened
+Black-naped Fruit Dove	Ptilinopus melanospilus	
+Pink-headed Fruit Dove	Ptilinopus porphyreus	Endemic (country/region)
+Banded Fruit Dove	Ptilinopus cinctus	
  
 GRUIFORMES: Rallidae
 
 Slaty-breasted Rail	Lewinia striata	
-Buff-banded Rail	Hypotaenidia philippensis	
+Buff-banded Rail	Gallirallus philippensis	
 Common Moorhen	Gallinula chloropus	
 Eurasian Coot	Fulica atra	Rare/Accidental
-Black-backed Swamphen	Porphyrio indicus	Endemic (country/region)
-Ruddy-breasted Crake	Zapornia fusca	
-Baillon's Crake	Zapornia pusilla	
-Red-legged Crake	Rallina fasciata	Rare/Accidental
+Purple Swamphen	Porphyrio porphyrio	Rare/Accidental
 White-browed Crake	Poliolimnas cinereus	
 Watercock	Gallicrex cinerea	
 White-breasted Waterhen	Amaurornis phoenicurus	
- 
-PODICIPEDIFORMES: Podicipedidae
-
-Tricolored Grebe	Tachybaptus tricolor	
-Australasian Grebe	Tachybaptus novaehollandiae	Rare/Accidental
- 
-CHARADRIIFORMES: Turnicidae
-
-Common Buttonquail	Turnix sylvaticus	
-Barred Buttonquail	Turnix suscitator	
+Slaty-legged Crake	Rallina eurizonoides	
+Red-legged Crake	Rallina fasciata	Rare/Accidental
+Ruddy-breasted Crake	Zapornia fusca	
+Baillon's Crake	Zapornia pusilla	
  
 CHARADRIIFORMES: Burhinidae
 
-Beach Stone-curlew	Esacus magnirostris	
- 
-CHARADRIIFORMES: Haematopodidae
-
-Pied Oystercatcher	Haematopus longirostris	Rare/Accidental
-Sooty Oystercatcher	Haematopus fuliginosus	Rare/Accidental
+Beach Stone-curlew	Esacus magnirostris	Near-threatened
  
 CHARADRIIFORMES: Recurvirostridae
 
 Pied Stilt	Himantopus leucocephalus	
  
+CHARADRIIFORMES: Haematopodidae
+
+Sooty Oystercatcher	Haematopus fuliginosus	Rare/Accidental
+Pied Oystercatcher	Haematopus longirostris	Rare/Accidental
+ 
 CHARADRIIFORMES: Charadriidae
 
+Grey Plover	Pluvialis squatarola	Vulnerable
 Pacific Golden Plover	Pluvialis fulva	
-Grey Plover	Pluvialis squatarola	
-Long-billed Plover	Charadrius placidus	Rare/Accidental
-Little Ringed Plover	Charadrius dubius	
-Kentish Plover	Charadrius alexandrinus	
-Javan Plover	Charadrius javanicus	Endemic (country/region)
-Malaysian Plover	Charadrius peronii	
-Lesser Sand Plover	Charadrius mongolus	
-Greater Sand Plover	Charadrius leschenaultii	
-Oriental Plover	Charadrius veredus	
+Common Ringed Plover	Charadrius hiaticula	Rare/Accidental
+Long-billed Plover	Thinornis placidus	Rare/Accidental
+Little Ringed Plover	Thinornis dubius	
+Oriental Plover	Anarhynchus veredus	
+Tibetan Sand Plover	Anarhynchus atrifrons	
+Siberian Sand Plover	Anarhynchus mongolus	Endangered
+Greater Sand Plover	Anarhynchus leschenaultii	
+Red-capped Plover	Anarhynchus ruficapillus	
+Malaysian Plover	Anarhynchus peronii	Near-threatened
+Javan Plover	Anarhynchus javanicus	Endemic (country/region)
+Kentish Plover	Anarhynchus alexandrinus	
  
 CHARADRIIFORMES: Rostratulidae
 
@@ -145,71 +129,78 @@ Pheasant-tailed Jacana	Hydrophasianus chirurgus	Rare/Accidental
  
 CHARADRIIFORMES: Scolopacidae
 
-Eurasian Whimbrel	Numenius phaeopus	
 Little Curlew	Numenius minutus	Rare/Accidental
-Far Eastern Curlew	Numenius madagascariensis	
-Eurasian Curlew	Numenius arquata	
-Bar-tailed Godwit	Limosa lapponica	
-Black-tailed Godwit	Limosa limosa	
-Ruddy Turnstone	Arenaria interpres	
-Great Knot	Calidris tenuirostris	
-Red Knot	Calidris canutus	
-Ruff	Calidris pugnax	
-Broad-billed Sandpiper	Calidris falcinellus	Rare/Accidental
-Sharp-tailed Sandpiper	Calidris acuminata	
-Curlew Sandpiper	Calidris ferruginea	
-Temminck's Stint	Calidris temminckii	
-Long-toed Stint	Calidris subminuta	
-Red-necked Stint	Calidris ruficollis	
-Sanderling	Calidris alba	
-Little Stint	Calidris minuta	Rare/Accidental
-Buff-breasted Sandpiper	Calidris subruficollis	Rare/Accidental
-Pectoral Sandpiper	Calidris melanotos	Rare/Accidental
-Asian Dowitcher	Limnodromus semipalmatus	
-Long-billed Dowitcher	Limnodromus scolopaceus	Rare/Accidental
-Pin-tailed Snipe	Gallinago stenura	
+Eurasian Whimbrel	Numenius phaeopus	
+Far Eastern Curlew	Numenius madagascariensis	Endangered
+Eurasian Curlew	Numenius arquata	Near-threatened
+Bar-tailed Godwit	Limosa lapponica	Near-threatened
+Black-tailed Godwit	Limosa limosa	Near-threatened
+Asian Dowitcher	Limnodromus semipalmatus	Near-threatened
+Long-billed Dowitcher	Limnodromus scolopaceus	Rare/Accidental Near-threatened
 Swinhoe's Snipe	Gallinago megala	
+Pin-tailed Snipe	Gallinago stenura	
 Terek Sandpiper	Xenus cinereus	
-Red-necked Phalarope	Phalaropus lobatus	
 Common Sandpiper	Actitis hypoleucos	
+Red-necked Phalarope	Phalaropus lobatus	
 Green Sandpiper	Tringa ochropus	Rare/Accidental
 Grey-tailed Tattler	Tringa brevipes	
-Common Redshank	Tringa totanus	
 Marsh Sandpiper	Tringa stagnatilis	
 Wood Sandpiper	Tringa glareola	
+Common Redshank	Tringa totanus	
 Spotted Redshank	Tringa erythropus	
 Common Greenshank	Tringa nebularia	
+Nordmann's Greenshank	Tringa guttifer	Endangered
+Ruddy Turnstone	Arenaria interpres	Near-threatened
+Red Knot	Calidris canutus	Near-threatened
+Great Knot	Calidris tenuirostris	Endangered
+Ruff	Calidris pugnax	
+Sharp-tailed Sandpiper	Calidris acuminata	Vulnerable
+Broad-billed Sandpiper	Calidris falcinellus	Rare/Accidental Vulnerable
+Curlew Sandpiper	Calidris ferruginea	Vulnerable
+Red-necked Stint	Calidris ruficollis	Near-threatened
+Temminck's Stint	Calidris temminckii	
+Long-toed Stint	Calidris subminuta	
+Buff-breasted Sandpiper	Calidris subruficollis	Rare/Accidental Vulnerable
+Sanderling	Calidris alba	
+Pectoral Sandpiper	Calidris melanotos	Rare/Accidental
+Little Stint	Calidris minuta	Rare/Accidental
+ 
+CHARADRIIFORMES: Turnicidae
+
+Barred Buttonquail	Turnix suscitator	
+Common Buttonquail	Turnix sylvaticus	
  
 CHARADRIIFORMES: Glareolidae
 
-Australian Pratincole	Stiltia isabella	Rare/Accidental
+Australian Pratincole	Glareola isabella	Rare/Accidental
 Oriental Pratincole	Glareola maldivarum	
- 
-CHARADRIIFORMES: Laridae
-
-Black Noddy	Anous minutus	Rare/Accidental
-Silver Gull	Chroicocephalus novaehollandiae	Rare/Accidental
-Black-headed Gull	Chroicocephalus ridibundus	Rare/Accidental
-Gull-billed Tern	Gelochelidon nilotica	
-Australian Tern	Gelochelidon macrotarsa	
-Caspian Tern	Hydroprogne caspia	
-Greater Crested Tern	Thalasseus bergii	
-Lesser Crested Tern	Thalasseus bengalensis	
-Little Tern	Sternula albifrons	
-Aleutian Tern	Onychoprion aleuticus	
-Bridled Tern	Onychoprion anaethetus	
-Sooty Tern	Onychoprion fuscatus	Rare/Accidental
-Roseate Tern	Sterna dougallii	
-Black-naped Tern	Sterna sumatrana	
-Common Tern	Sterna hirundo	
-Whiskered Tern	Chlidonias hybrida	
-White-winged Tern	Chlidonias leucopterus	
  
 CHARADRIIFORMES: Stercorariidae
 
-Pomarine Jaeger	Stercorarius pomarinus	Rare/Accidental
 Parasitic Jaeger	Stercorarius parasiticus	Rare/Accidental
 Long-tailed Jaeger	Stercorarius longicaudus	Rare/Accidental
+Pomarine Jaeger	Stercorarius pomarinus	Rare/Accidental
+ 
+CHARADRIIFORMES: Laridae
+
+Brown Noddy	Anous stolidus	
+Black Noddy	Anous minutus	Rare/Accidental
+Aleutian Tern	Onychoprion aleuticus	Vulnerable
+Sooty Tern	Onychoprion fuscatus	Rare/Accidental
+Bridled Tern	Onychoprion anaethetus	
+Little Tern	Sternula albifrons	
+Caspian Tern	Hydroprogne caspia	
+Australian Tern	Gelochelidon macrotarsa	
+Gull-billed Tern	Gelochelidon nilotica	
+Whiskered Tern	Chlidonias hybrida	
+White-winged Tern	Chlidonias leucopterus	
+Greater Crested Tern	Thalasseus bergii	
+Lesser Crested Tern	Thalasseus bengalensis	
+Common Tern	Sterna hirundo	
+Black-naped Tern	Sterna sumatrana	
+Roseate Tern	Sterna dougallii	
+Black-headed Gull	Chroicocephalus ridibundus	Rare/Accidental
+Silver Gull	Chroicocephalus novaehollandiae	Rare/Accidental
  
 PHAETHONTIFORMES: Phaethontidae
 
@@ -222,32 +213,34 @@ Wilson's Storm Petrel	Oceanites oceanicus
  
 PROCELLARIIFORMES: Hydrobatidae
 
-Swinhoe's Storm Petrel	Oceanodroma monorhis	
-Matsudaira's Storm Petrel	Oceanodroma matsudairae	Rare/Accidental
+Swinhoe's Storm Petrel	Hydrobates monorhis	Near-threatened
+Matsudaira's Storm Petrel	Hydrobates matsudairae	Rare/Accidental Vulnerable
  
 PROCELLARIIFORMES: Procellariidae
 
-Streaked Shearwater	Calonectris leucomelas	
-Wedge-tailed Shearwater	Ardenna pacifica	
 Bulwer's Petrel	Bulweria bulwerii	Rare/Accidental
+Streaked Shearwater	Calonectris leucomelas	Near-threatened
+Wedge-tailed Shearwater	Ardenna pacifica	
+Tropical Shearwater	Puffinus bailloni	
  
 CICONIIFORMES: Ciconiidae
 
-Milky Stork	Mycteria cinerea	Rare/Accidental
-Woolly-necked Stork	Ciconia episcopus	Rare/Accidental
-Lesser Adjutant	Leptoptilos javanicus	
+Lesser Adjutant	Leptoptilos javanicus	Near-threatened
+Milky Stork	Mycteria cinerea	Rare/Accidental Endangered
+Asian Woolly-necked Stork	Ciconia episcopus	Rare/Accidental Near-threatened
  
 SULIFORMES: Fregatidae
 
-Christmas Frigatebird	Fregata andrewsi	Rare/Accidental
-Great Frigatebird	Fregata minor	
 Lesser Frigatebird	Fregata ariel	
+Christmas Frigatebird	Fregata andrewsi	Rare/Accidental Vulnerable
+Great Frigatebird	Fregata minor	
  
 SULIFORMES: Sulidae
 
-Masked Booby	Sula dactylatra	
+Abbott's Booby	Papasula abbotti	Endangered
 Red-footed Booby	Sula sula	Rare/Accidental
 Brown Booby	Sula leucogaster	
+Masked Booby	Sula dactylatra	
  
 SULIFORMES: Anhingidae
 
@@ -255,47 +248,81 @@ Oriental Darter	Anhinga melanogaster	Rare/Accidental
  
 SULIFORMES: Phalacrocoracidae
 
-Little Cormorant	Microcarbo niger	Rare/Accidental
 Little Pied Cormorant	Microcarbo melanoleucos	
-Little Black Cormorant	Phalacrocorax sulcirostris	Rare/Accidental
+Little Cormorant	Microcarbo niger	Rare/Accidental
 Great Cormorant	Phalacrocorax carbo	Rare/Accidental
+Little Black Cormorant	Phalacrocorax sulcirostris	Rare/Accidental
  
 PELECANIFORMES: Threskiornithidae
 
 Glossy Ibis	Plegadis falcinellus	Rare/Accidental
 Royal Spoonbill	Platalea regia	Rare/Accidental
  
-PELECANIFORMES: Ardeidae
-
-Yellow Bittern	Ixobrychus sinensis	
-Cinnamon Bittern	Ixobrychus cinnamomeus	
-Black Bittern	Ixobrychus flavicollis	Rare/Accidental
-Malayan Night Heron	Gorsachius melanolophus	Rare/Accidental
-Black-crowned Night Heron	Nycticorax nycticorax	
-Nankeen Night Heron	Nycticorax caledonicus	Rare/Accidental
-Striated Heron	Butorides striata	
-Javan Pond Heron	Ardeola speciosa	
-Eastern Cattle Egret	Bubulcus coromandus	
-Grey Heron	Ardea cinerea	Rare/Accidental
-Great-billed Heron	Ardea sumatrana	Rare/Accidental
-Purple Heron	Ardea purpurea	
-Great Egret	Ardea alba	Rare/Accidental
-Intermediate Egret	Ardea intermedia	
-Pied Heron	Egretta picata	
-White-faced Heron	Egretta novaehollandiae	
-Little Egret	Egretta garzetta	
-Pacific Reef Heron	Egretta sacra	
-Chinese Egret	Egretta eulophotes	Rare/Accidental
- 
 PELECANIFORMES: Pelecanidae
 
 Great White Pelican	Pelecanus onocrotalus	Rare/Accidental
 Australian Pelican	Pelecanus conspicillatus	Rare/Accidental
  
+PELECANIFORMES: Ardeidae
+
+Black Bittern	Botaurus flavicollis	Rare/Accidental
+Cinnamon Bittern	Botaurus cinnamomeus	
+Yellow Bittern	Botaurus sinensis	
+Malayan Night Heron	Gorsachius melanolophus	Rare/Accidental
+Pied Heron	Egretta picata	
+White-faced Heron	Egretta novaehollandiae	
+Chinese Egret	Egretta eulophotes	Rare/Accidental Vulnerable
+Pacific Reef Heron	Egretta sacra	
+Little Egret	Egretta garzetta	
+Nankeen Night Heron	Nycticorax caledonicus	Rare/Accidental
+Black-crowned Night Heron	Nycticorax nycticorax	
+Little Heron	Butorides atricapilla	
+Javan Pond Heron	Ardeola speciosa	
+Great Egret	Ardea alba	Rare/Accidental
+Medium Egret	Ardea intermedia	
+Eastern Cattle Egret	Ardea coromanda	
+Great-billed Heron	Ardea sumatrana	Rare/Accidental
+Purple Heron	Ardea purpurea	
+Grey Heron	Ardea cinerea	Rare/Accidental
+ 
+CAPRIMULGIFORMES: Caprimulgidae
+
+Large-tailed Nightjar	Caprimulgus macrurus	
+Savanna Nightjar	Caprimulgus affinis	
+ 
+APODIFORMES: Hemiprocnidae
+
+Grey-rumped Treeswift	Hemiprocne longipennis	
+ 
+APODIFORMES: Apodidae
+
+Silver-backed Needletail	Hirundapus cochinchinensis	
+White-throated Needletail	Hirundapus caudacutus	
+Brown-backed Needletail	Hirundapus giganteus	
+Asian Palm Swift	Cypsiurus balasiensis	
+Fork-tailed Swift	Apus pacificus	
+Little Swift	Apus affinis	
+Linchi Swiftlet	Collocalia linchi	
+Mossy-nest Swiftlet	Aerodramus salangana	
+Edible-nest Swiftlet	Aerodramus fuciphagus	
+ 
+STRIGIFORMES: Tytonidae
+
+Oriental Bay Owl	Phodilus badius	
+Eastern Barn Owl	Tyto javanica	
+ 
+STRIGIFORMES: Strigidae
+
+Brown Boobook	Ninox scutulata	
+Northern Boobook	Ninox japonica	
+Javan Owlet	Glaucidium castanopterum	Endemic (country/region)
+Sunda Scops Owl	Otus lempiji	
+Buffy Fish Owl	Ketupa ketupu	
+Barred Eagle-Owl	Ketupa sumatrana	Near-threatened
+ 
 ACCIPITRIFORMES: Pandionidae
 
-Western Osprey	Pandion haliaetus	
-Eastern Osprey	Pandion cristatus	
+Osprey	Pandion haliaetus	
  
 ACCIPITRIFORMES: Accipitridae
 
@@ -303,120 +330,118 @@ Black-winged Kite	Elanus caeruleus	Rare/Accidental
 Crested Honey Buzzard	Pernis ptilorhynchus	
 Crested Serpent Eagle	Spilornis cheela	
 Short-toed Snake Eagle	Circaetus gallicus	Rare/Accidental
+Javan Hawk-Eagle	Nisaetus bartelsi	Rare/Accidental Endangered
 Changeable Hawk-Eagle	Nisaetus cirrhatus	
-Javan Hawk-Eagle	Nisaetus bartelsi	Rare/Accidental
-Rufous-bellied Eagle	Lophotriorchis kienerii	
+Rufous-bellied Eagle	Lophotriorchis kienerii	Near-threatened
 Black Eagle	Ictinaetus malaiensis	
 Booted Eagle	Hieraaetus pennatus	Rare/Accidental
-Crested Goshawk	Accipiter trivirgatus	
-Chinese Sparrowhawk	Accipiter soloensis	
-Japanese Sparrowhawk	Accipiter gularis	
-Besra	Accipiter virgatus	
-Black Kite	Milvus migrans	Rare/Accidental
+Crested Goshawk	Lophospiza trivirgata	
+Besra	Tachyspiza virgata	
+Japanese Sparrowhawk	Tachyspiza gularis	
+Chinese Sparrowhawk	Tachyspiza soloensis	
 Brahminy Kite	Haliastur indus	
-White-bellied Sea Eagle	Haliaeetus leucogaster	
+Black Kite	Milvus migrans	
+White-bellied Sea Eagle	Icthyophaga leucogaster	
+Grey-headed Fish Eagle	Icthyophaga ichthyaetus	Near-threatened
 Grey-faced Buzzard	Butastur indicus	
+Common Buzzard	Buteo buteo	
 Eastern Buzzard	Buteo japonicus	
- 
-STRIGIFORMES: Tytonidae
-
-Eastern Barn Owl	Tyto javanica	
-Oriental Bay Owl	Phodilus badius	
- 
-STRIGIFORMES: Strigidae
-
-Northern Boobook	Ninox japonica	
-Brown Hawk-Owl	Ninox scutulata	
-Javan Owlet	Glaucidium castanopterum	Endemic (country/region)
-Sunda Scops Owl	Otus lempiji	
-Barred Eagle-Owl	Bubo sumatranus	
-Buffy Fish Owl	Ketupa ketupu	
  
 BUCEROTIFORMES: Bucerotidae
 
 Oriental Pied Hornbill	Anthracoceros albirostris	
-Wreathed Hornbill	Rhyticeros undulatus	
+Wreathed Hornbill	Rhyticeros undulatus	Vulnerable
  
 CORACIIFORMES: Coraciidae
 
 Oriental Dollarbird	Eurystomus orientalis	
  
-CORACIIFORMES: Alcedinidae
-
-Stork-billed Kingfisher	Pelargopsis capensis	Rare/Accidental
-White-throated Kingfisher	Halcyon smyrnensis	
-Javan Kingfisher	Halcyon cyanoventris	Endemic (country/region)
-Collared Kingfisher	Todiramphus chloris	
-Sacred Kingfisher	Todiramphus sanctus	
-Cerulean Kingfisher	Alcedo coerulescens	Endemic (country/region)
-Blue-eared Kingfisher	Alcedo meninting	Rare/Accidental
-Common Kingfisher	Alcedo atthis	Rare/Accidental
-Oriental Dwarf Kingfisher	Ceyx erithaca	
- 
 CORACIIFORMES: Meropidae
 
-Blue-tailed Bee-eater	Merops philippinus	
-Rainbow Bee-eater	Merops ornatus	Rare/Accidental
 Chestnut-headed Bee-eater	Merops leschenaulti	
+Rainbow Bee-eater	Merops ornatus	Rare/Accidental
+Blue-tailed Bee-eater	Merops philippinus	
+ 
+CORACIIFORMES: Alcedinidae
+
+Blue-eared Kingfisher	Alcedo meninting	Rare/Accidental
+Cerulean Kingfisher	Alcedo coerulescens	Endemic (country/region)
+Common Kingfisher	Alcedo atthis	Rare/Accidental
+Black-backed Dwarf Kingfisher	Ceyx erithaca	Near-threatened
+Rufous-backed Dwarf Kingfisher	Ceyx rufidorsa	
+Stork-billed Kingfisher	Pelargopsis capensis	Rare/Accidental
+Ruddy Kingfisher	Halcyon coromanda	
+Black-capped Kingfisher	Halcyon pileata	Rare/Accidental Vulnerable
+Javan Kingfisher	Halcyon cyanoventris	Endemic (country/region)
+White-throated Kingfisher	Halcyon smyrnensis	
+Sacred Kingfisher	Todiramphus sanctus	
+Collared Kingfisher	Todiramphus chloris	
  
 PICIFORMES: Megalaimidae
 
-Lineated Barbet	Psilopogon lineatus	
-Flame-fronted Barbet	Psilopogon armillaris	Endemic (country/region)
-Yellow-eared Barbet	Psilopogon australis	
 Coppersmith Barbet	Psilopogon haemacephalus	
+Yellow-eared Barbet	Psilopogon australis	
+Flame-fronted Barbet	Psilopogon armillaris	Endemic (country/region)
+Lineated Barbet	Psilopogon lineatus	
  
 PICIFORMES: Picidae
 
+Common Flameback	Dinopium javanense	
+Laced Woodpecker	Picus vittatus	
+White-bellied Woodpecker	Dryocopus javensis	
+Javan Flameback	Chrysocolaptes strictus	Near-threatened
 Sunda Pygmy Woodpecker	Yungipicus moluccensis	
 Freckle-breasted Woodpecker	Dendrocopos analis	
-White-bellied Woodpecker	Dryocopus javensis	
-Laced Woodpecker	Picus vittatus	
-Common Flameback	Dinopium javanense	
-Javan Flameback	Chrysocolaptes strictus	
  
 FALCONIFORMES: Falconidae
 
 Black-thighed Falconet	Microhierax fringillarius	
-Spotted Kestrel	Falco moluccensis	Endemic (country/region)
 Nankeen Kestrel	Falco cenchroides	Rare/Accidental
+Spotted Kestrel	Falco moluccensis	
 Oriental Hobby	Falco severus	
 Peregrine Falcon	Falco peregrinus	
  
 PSITTACIFORMES: Cacatuidae
 
-Tanimbar Corella	Cacatua goffiniana	Endemic (country/region)
-Sulphur-crested Cockatoo	Cacatua galerita	
-Yellow-crested Cockatoo	Cacatua sulphurea	Endemic (country/region)
+Tanimbar Corella	Cacatua goffiniana	Endemic (country/region) Near-threatened
+Salmon-crested Cockatoo	Cacatua moluccensis	Endemic (country/region) Endangered
+Yellow-crested Cockatoo	Cacatua sulphurea	Rare/Accidental Critically endangered
  
 PSITTACIFORMES: Psittaculidae
 
-Red-cheeked Parrot	Geoffroyus geoffroyi	
+Papuan Eclectus	Eclectus polychloros	
 Great-billed Parrot	Tanygnathus megalorynchos	Rare/Accidental
-Red-breasted Parakeet	Psittacula alexandri	
-Black-capped Lory	Lorius lory	
-Sunset Lorikeet	Trichoglossus forsteni	
+Red-breasted Parakeet	Psittacula alexandri	Near-threatened
+Yellow-throated Hanging Parrot	Loriculus pusillus	Endemic (country/region) Near-threatened
 Coconut Lorikeet	Trichoglossus haematodus	
-Yellow-throated Hanging Parrot	Loriculus pusillus	Endemic (country/region)
+Olive-headed Lorikeet	Trichoglossus euteles	
+Sunset Lorikeet	Trichoglossus forsteni	Endangered
  
 PASSERIFORMES: Pittidae
 
 Javan Banded Pitta	Hydrornis guajanus	
+Blue-winged Pitta	Pitta moluccensis	
 Ornate Pitta	Pitta concinna	
 Elegant Pitta	Pitta elegans	Rare/Accidental
- 
-PASSERIFORMES: Meliphagidae
-
-Indonesian Honeyeater	Lichmera limbata	Endemic (country/region)
  
 PASSERIFORMES: Acanthizidae
 
 Golden-bellied Gerygone	Gerygone sulphurea	
  
-PASSERIFORMES: Vangidae
+PASSERIFORMES: Meliphagidae
 
-Black-winged Flycatcher-shrike	Hemipus hirundinaceus	
-Large Woodshrike	Tephrodornis virgatus	Rare/Accidental
+Brown Honeyeater	Lichmera indistincta	
+ 
+PASSERIFORMES: Campephagidae
+
+Small Minivet	Pericrocotus cinnamomeus	
+Scarlet Minivet	Pericrocotus flammeus	
+Black-faced Cuckooshrike	Coracina novaehollandiae	
+Sunda Cuckooshrike	Coracina larvata	Rare/Accidental
+Oriental Cuckooshrike	Coracina javensis	
+White-shouldered Triller	Lalage sueurii	
+Pied Triller	Lalage nigra	
+Lesser Cuckooshrike	Lalage fimbriata	
  
 PASSERIFORMES: Artamidae
 
@@ -426,55 +451,49 @@ PASSERIFORMES: Aegithinidae
 
 Common Iora	Aegithina tiphia	
  
-PASSERIFORMES: Campephagidae
+PASSERIFORMES: Vangidae
 
-Small Minivet	Pericrocotus cinnamomeus	
-Scarlet Minivet	Pericrocotus speciosus	
-Black-faced Cuckooshrike	Coracina novaehollandiae	
-Javan Cuckooshrike	Coracina javensis	
-White-shouldered Triller	Lalage sueurii	Endemic (country/region)
-Pied Triller	Lalage nigra	
-Lesser Cuckooshrike	Lalage fimbriata	
- 
-PASSERIFORMES: Pachycephalidae
-
-Mangrove Whistler	Pachycephala cinerea	
-Rusty-breasted Whistler	Pachycephala fulvotincta	
-Baliem Whistler	Pachycephala balim	
- 
-PASSERIFORMES: Laniidae
-
-Tiger Shrike	Lanius tigrinus	Rare/Accidental
-Brown Shrike	Lanius cristatus	
-Long-tailed Shrike	Lanius schach	
+Black-winged Flycatcher-shrike	Hemipus hirundinaceus	
+Large Woodshrike	Tephrodornis virgatus	Rare/Accidental
  
 PASSERIFORMES: Oriolidae
 
 Dark-throated Oriole	Oriolus xanthonotus	
 Black-naped Oriole	Oriolus chinensis	
  
+PASSERIFORMES: Pachycephalidae
+
+Tenggara Whistler	Pachycephala calliope	
+Mangrove Whistler	Pachycephala cinerea	
+ 
+PASSERIFORMES: Rhipiduridae
+
+Sunda Pied Fantail	Rhipidura javanica	
+Supertramp Fantail	Rhipidura semicollaris	
+ 
 PASSERIFORMES: Dicruridae
 
 Greater Racket-tailed Drongo	Dicrurus paradiseus	
 Hair-crested Drongo	Dicrurus hottentottus	
-Balicassiao	Dicrurus balicassius	
 Ashy Drongo	Dicrurus leucophaeus	
 Black Drongo	Dicrurus macrocercus	
- 
-PASSERIFORMES: Rhipiduridae
-
-Malaysian Pied Fantail	Rhipidura javanica	
  
 PASSERIFORMES: Monarchidae
 
 Black-naped Monarch	Hypothymis azurea	
 Blyth's Paradise Flycatcher	Terpsiphone affinis	
  
+PASSERIFORMES: Laniidae
+
+Tiger Shrike	Lanius tigrinus	Rare/Accidental
+Long-tailed Shrike	Lanius schach	
+Brown Shrike	Lanius cristatus	
+ 
 PASSERIFORMES: Corvidae
 
 Racket-tailed Treepie	Crypsirina temia	
-Slender-billed Crow	Corvus enca	
 Large-billed Crow	Corvus macrorhynchos	
+Sunda Crow	Corvus enca	
  
 PASSERIFORMES: Stenostiridae
 
@@ -486,42 +505,21 @@ Cinereous Tit	Parus cinereus
  
 PASSERIFORMES: Alaudidae
 
-Horsfield's Bush Lark	Mirafra javanica	
+Singing Bush Lark	Mirafra javanica	
  
-PASSERIFORMES: Pycnonotidae
+PASSERIFORMES: Cisticolidae
 
-Brown-cheeked Bulbul	Alophoixus bres	
-Black-headed Bulbul	Brachypodius melanocephalos	
-Ruby-throated Bulbul	Rubigula dispar	
-Orange-spotted Bulbul	Pycnonotus bimaculatus	
-Yellow-vented Bulbul	Pycnonotus goiavier	
-Sooty-headed Bulbul	Pycnonotus aurigaster	
- 
-PASSERIFORMES: Hirundinidae
-
-Barn Swallow	Hirundo rustica	
-Pacific Swallow	Hirundo tahitica	
-Asian House Martin	Delichon dasypus	
-Red-rumped Swallow	Cecropis daurica	Rare/Accidental
-Striated Swallow	Cecropis striolata	
- 
-PASSERIFORMES: Cettiidae
-
-Yellow-bellied Warbler	Abroscopus superciliaris	
-Mountain Tailorbird	Phyllergates cucullatus	
-Sunda Bush Warbler	Horornis vulcanius	
- 
-PASSERIFORMES: Phylloscopidae
-
-Eastern Crowned Warbler	Phylloscopus coronatus	Rare/Accidental
-Japanese Leaf Warbler	Phylloscopus xanthodryas	
-Kamchatka Leaf Warbler	Phylloscopus examinandus	
-Arctic Warbler	Phylloscopus borealis	
-Sunda Warbler	Phylloscopus grammiceps	Endemic (country/region)
-Mountain Leaf Warbler	Phylloscopus trivirgatus	
+Olive-backed Tailorbird	Orthotomus sepium	Endemic (country/region)
+Ashy Tailorbird	Orthotomus ruficeps	
+Bar-winged Prinia	Prinia familiaris	Endemic (country/region) Near-threatened
+Brown Prinia	Prinia polychroa	
+Plain Prinia	Prinia inornata	Introduced species
+Golden-headed Cisticola	Cisticola exilis	
+Zitting Cisticola	Cisticola juncidis	
  
 PASSERIFORMES: Acrocephalidae
 
+Black-browed Reed Warbler	Acrocephalus bistrigiceps	Rare/Accidental
 Oriental Reed Warbler	Acrocephalus orientalis	
 Clamorous Reed Warbler	Acrocephalus stentoreus	
  
@@ -529,140 +527,170 @@ PASSERIFORMES: Locustellidae
 
 Pallas's Grasshopper Warbler	Helopsaltes certhiola	
 Lanceolated Warbler	Locustella lanceolata	
-Javan Bush Warbler	Locustella montis	Endemic (country/region)
+Javan Bush Warbler	Locustella montis	
 Striated Grassbird	Megalurus palustris	
  
-PASSERIFORMES: Cisticolidae
+PASSERIFORMES: Hirundinidae
 
-Zitting Cisticola	Cisticola juncidis	
-Golden-headed Cisticola	Cisticola exilis	
-Deignan's Prinia	Prinia polychroa	
-Bar-winged Prinia	Prinia familiaris	Endemic (country/region)
-Plain Prinia	Prinia inornata	
-Ashy Tailorbird	Orthotomus ruficeps	
-Olive-backed Tailorbird	Orthotomus sepium	Endemic (country/region)
+Pacific Swallow	Hirundo javanica	
+Barn Swallow	Hirundo rustica	
+Asian House Martin	Delichon dasypus	
+Eastern Red-rumped Swallow	Cecropis daurica	
+ 
+PASSERIFORMES: Cettiidae
+
+Yellow-bellied Warbler	Abroscopus superciliaris	
+Mountain Tailorbird	Phyllergates cucullatus	
+Aberrant Bush Warbler	Horornis flavolivaceus	
+ 
+PASSERIFORMES: Phylloscopidae
+
+Eastern Crowned Warbler	Phylloscopus coronatus	Rare/Accidental
+Japanese Leaf Warbler	Phylloscopus xanthodryas	
+Arctic Warbler	Phylloscopus borealis	
+Kamchatka Leaf Warbler	Phylloscopus examinandus	
+Sunda Warbler	Phylloscopus grammiceps	Endemic (country/region)
+Mountain Leaf Warbler	Phylloscopus trivirgatus	
+ 
+PASSERIFORMES: Pycnonotidae
+
+Black-headed Bulbul	Microtarsus melanocephalos	
+Ruby-throated Bulbul	Rubigula dispar	Vulnerable
+Orange-spotted Bulbul	Pycnonotus bimaculatus	Introduced species Near-threatened
+Yellow-vented Bulbul	Pycnonotus goiavier	
+Sooty-headed Bulbul	Pycnonotus aurigaster	
+Brown-cheeked Bulbul	Alophoixus bres	Endangered
  
 PASSERIFORMES: Zosteropidae
 
-Mees's White-eye	Heleia javanica	Endemic (country/region)
+Javan Heleia	Heleia javanica	Endemic (country/region)
 Warbling White-eye	Zosterops japonicus	
 Lemon-bellied White-eye	Zosterops chloris	
-Sangkar White-eye	Zosterops melanurus	
+Sangkar White-eye	Zosterops melanurus	Vulnerable
  
 PASSERIFORMES: Timaliidae
 
 Chestnut-capped Babbler	Timalia pileata	Rare/Accidental
+Grey-cheeked Tit-Babbler	Mixornis flavicollis	Endemic (country/region)
 Crescent-chested Babbler	Cyanoderma melanothorax	Endemic (country/region)
-Chestnut-backed Scimitar Babbler	Pomatorhinus montanus	
+Javan Scimitar Babbler	Pomatorhinus montanus	Vulnerable
  
 PASSERIFORMES: Pellorneidae
 
+Large Wren-Babbler	Turdinus macrodactylus	Uncertain origin Near-threatened
+Javan Black-capped Babbler	Pellorneum capistratum	Endemic (country/region)
 Horsfield's Babbler	Malacocincla sepiaria	
- 
-PASSERIFORMES: Leiothrichidae
-
-Chestnut-capped Laughingthrush	Pterorhinus mitratus	
  
 PASSERIFORMES: Sittidae
 
+Blue Nuthatch	Sitta azurea	
 Velvet-fronted Nuthatch	Sitta frontalis	
  
 PASSERIFORMES: Sturnidae
 
-Asian Glossy Starling	Aplonis panayensis	
-Short-tailed Starling	Aplonis minor	
-White-necked Myna	Streptocitta albicollis	
 Grosbeak Starling	Scissirostrum dubium	Endemic (country/region)
 Common Hill Myna	Gracula religiosa	
-Javan Myna	Acridotheres javanicus	Endemic (country/region)
-Common Myna	Acridotheres tristis	
-Black-winged Starling	Acridotheres melanopterus	Endemic (country/region)
-Pied Myna	Gracupica contra	
+Short-tailed Starling	Aplonis minor	
+Asian Glossy Starling	Aplonis panayensis	
+Rosy Starling	Pastor roseus	Rare/Accidental
 Daurian Starling	Agropsar sturninus	
 Chestnut-cheeked Starling	Agropsar philippensis	
-Bali Myna	Leucopsar rothschildi	Endemic
-Rosy Starling	Pastor roseus	Rare/Accidental
+Javan Pied Myna	Gracupica jalla	Critically endangered
+Bali Starling	Leucopsar rothschildi	Endemic Critically endangered
+Bank Myna	Acridotheres ginginianus	Uncertain origin
+Common Myna	Acridotheres tristis	
+Black-winged Myna	Acridotheres melanopterus	Endemic (country/region) Endangered
+Javan Myna	Acridotheres javanicus	Introduced species Vulnerable
  
 PASSERIFORMES: Turdidae
 
-Orange-headed Thrush	Geokichla citrina	
-Siberian Thrush	Geokichla sibirica	
-Sunda Thrush	Zoothera andromedae	
 Scaly Thrush	Zoothera dauma	
-Island Thrush	Turdus poliocephalus	Rare/Accidental
+Sunda Thrush	Zoothera andromedae	
+Siberian Thrush	Geokichla sibirica	
+Orange-headed Thrush	Geokichla citrina	
 Eyebrowed Thrush	Turdus obscurus	
  
 PASSERIFORMES: Muscicapidae
 
 Oriental Magpie-Robin	Copsychus saularis	
+White-rumped Shama	Copsychus malabaricus	
 Grey-streaked Flycatcher	Muscicapa griseisticta	Rare/Accidental
+Ferruginous Flycatcher	Muscicapa ferruginea	
+Dark-sided Flycatcher	Muscicapa sibirica	
 Asian Brown Flycatcher	Muscicapa dauurica	
+Zappey's Flycatcher	Cyanoptila cumatilis	Near-threatened
+Blue-and-white Flycatcher	Cyanoptila cyanomelana	Rare/Accidental
 Mangrove Blue Flycatcher	Cyornis rufigastra	
 Fulvous-chested Jungle Flycatcher	Cyornis olivaceus	
-Blue-and-white Flycatcher	Cyanoptila cyanomelana	Rare/Accidental
-Zappey's Flycatcher	Cyanoptila cumatilis	
-Lesser Shortwing	Brachypteryx leucophris	
-White-browed Shortwing	Brachypteryx montana	
-White-crowned Forktail	Enicurus leschenaulti	
+Javan Forktail	Enicurus leschenaulti	
 Javan Whistling Thrush	Myophonus glaucinus	
+Lesser Shortwing	Brachypteryx leucophris	
+Javan Shortwing	Brachypteryx montana	
 Yellow-rumped Flycatcher	Ficedula zanthopygia	
 Narcissus Flycatcher	Ficedula narcissina	Rare/Accidental
 Mugimaki Flycatcher	Ficedula mugimaki	
-Little Pied Flycatcher	Ficedula westermanni	
 Snowy-browed Flycatcher	Ficedula hyperythra	
+Little Pied Flycatcher	Ficedula westermanni	
 Pied Bush Chat	Saxicola caprata	
- 
-PASSERIFORMES: Chloropseidae
-
-Greater Green Leafbird	Chloropsis sonnerati	Rare/Accidental
  
 PASSERIFORMES: Dicaeidae
 
-Thick-billed Flowerpecker	Dicaeum agile	Rare/Accidental
-Yellow-vented Flowerpecker	Dicaeum chrysorrheum	
+Yellow-vented Flowerpecker	Pachyglossa chrysorrhea	
+Thick-billed Flowerpecker	Pachyglossa agilis	Rare/Accidental
 Orange-bellied Flowerpecker	Dicaeum trigonostigma	
 Plain Flowerpecker	Dicaeum minullum	
-Blue-cheeked Flowerpecker	Dicaeum maugei	Endemic (country/region)
-Blood-breasted Flowerpecker	Dicaeum sanguinolentum	Endemic (country/region)
+Javan Flowerpecker	Dicaeum sanguinolentum	
+Red-chested Flowerpecker	Dicaeum maugei	
 Scarlet-headed Flowerpecker	Dicaeum trochileum	Endemic (country/region)
  
 PASSERIFORMES: Nectariniidae
 
-Brown-throated Sunbird	Anthreptes malacensis	
-Olive-backed Sunbird	Cinnyris jugularis	
-Javan Sunbird	Aethopyga mystacalis	
 Little Spiderhunter	Arachnothera longirostra	
-Grey-breasted Spiderhunter	Arachnothera modesta	
 Streaky-breasted Spiderhunter	Arachnothera affinis	
+Grey-breasted Spiderhunter	Arachnothera modesta	
+Brown-throated Sunbird	Anthreptes malacensis	
+Javan Sunbird	Aethopyga mystacalis	
+Ornate Sunbird	Cinnyris ornatus	
  
-PASSERIFORMES: Passeridae
+PASSERIFORMES: Chloropseidae
 
-Eurasian Tree Sparrow	Passer montanus	
+Javan Leafbird	Chloropsis cochinchinensis	Endemic (country/region) Endangered
+Greater Green Leafbird	Chloropsis sonnerati	Rare/Accidental Endangered
+ 
+PASSERIFORMES: Irenidae
+
+Asian Fairy-bluebird	Irena puella	
  
 PASSERIFORMES: Ploceidae
 
-Asian Golden Weaver	Ploceus hypoxanthus	
+Asian Golden Weaver	Ploceus hypoxanthus	Near-threatened
 Streaked Weaver	Ploceus manyar	
 Baya Weaver	Ploceus philippinus	
  
 PASSERIFORMES: Estrildidae
 
 Zebra Finch	Taeniopygia guttata	Rare/Accidental
-Java Sparrow	Lonchura oryzivora	Endemic (country/region)
+Java Sparrow	Padda oryzivora	Endemic (country/region) Endangered
 Scaly-breasted Munia	Lonchura punctulata	
-Black-faced Munia	Lonchura molucca	Endemic (country/region)
-White-bellied Munia	Lonchura leucogastra	Rare/Accidental
+Black-faced Munia	Lonchura molucca	
 Javan Munia	Lonchura leucogastroides	Endemic (country/region)
-Chestnut Munia	Lonchura atricapilla	
+White-bellied Munia	Lonchura leucogastra	Rare/Accidental
 White-capped Munia	Lonchura ferruginosa	Endemic (country/region)
+Chestnut Munia	Lonchura atricapilla	
+Pale-headed Munia	Lonchura pallida	
 White-headed Munia	Lonchura maja	
+Pin-tailed Parrotfinch	Erythrura prasina	
 Red Avadavat	Amandava amandava	
+ 
+PASSERIFORMES: Passeridae
+
+Eurasian Tree Sparrow	Passer montanus	
  
 PASSERIFORMES: Motacillidae
 
 Forest Wagtail	Dendronanthus indicus	Rare/Accidental
+Grey Wagtail	Motacilla cinerea	
 Western Yellow Wagtail	Motacilla flava	
 Eastern Yellow Wagtail	Motacilla tschutschensis	
-Grey Wagtail	Motacilla cinerea	
 White Wagtail	Motacilla alba	Rare/Accidental
 Paddyfield Pipit	Anthus rufulus	
